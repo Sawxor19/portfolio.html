@@ -582,6 +582,20 @@
   box-shadow: none;
 }
 
+/* Galeria com maioria de telas largas */
+@media (max-width: 760px) {
+  .projects-page .project-block-wide .project-shot-card img {
+    height: auto;
+  }
+
+  .projects-page .project-block-wide .project-shot-expand {
+    position: static;
+    order: 3;
+    justify-self: start;
+    margin: 0 16px 16px;
+  }
+}
+
 /* ===== README ===== */
 .repo-readme-note {
   margin-bottom: 14px;

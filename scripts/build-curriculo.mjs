@@ -26,7 +26,7 @@ const CV = {
       ["Testes", "Playwright, Jest, Vitest, ESLint"],
     ],
     projects: [
-      ["Sistema Mosquiteira.com", "Em uso", "Sistema de gestão que leva cada cliente do primeiro contato ao pagamento. Reduziu o trabalho manual de 4 a 5 horas para cerca de 30 minutos por cliente (estimativa), com cálculo de preço, orçamento, pedido de produção e recibo automáticos, além do primeiro atendimento com a IA da Meta. API REST com autenticação, geração de PDFs, mapas e publicação na Oracle Cloud.", "React, Vite, Node.js, Express, SQLite, Google Maps, PDFKit"],
+      ["Sistema Mosquiteira.com", "Em uso", "Sistema de gestão que leva cada cliente do primeiro contato ao pagamento. Reduziu o trabalho manual de 4 a 5 horas para cerca de 30 minutos por cliente (estimativa), com cálculo de preço, orçamento, pedido de produção e recibo automáticos, além do primeiro atendimento com a IA da Meta. API REST com autenticação, geração de PDFs, mapas e publicação na Oracle Cloud.", "React, Vite, Node.js, Express, SQLite, Leaflet, PDFKit"],
       ["E-Clinic", "Projeto próprio, desativado", "Plataforma SaaS para clínicas odontológicas, com agenda, prontuário, financeiro, controle de acesso por perfil e assinaturas.", "Next.js, TypeScript, Supabase, PostgreSQL, Stripe, Twilio"],
       ["Renúncias Fiscais de Santos", "Análise de dados", "Tratamento e análise de dados públicos, com painel sobre a distribuição das renúncias fiscais.", "Python, Pandas, Jupyter, Chart.js"],
     ],
@@ -55,7 +55,7 @@ const CV = {
       ["Testing", "Playwright, Jest, Vitest, ESLint"],
     ],
     projects: [
-      ["Mosquiteira.com Management System", "In use", "Takes each customer from first contact to payment. Cut manual work from 4–5 hours to about 30 minutes per customer (estimate), with automatic pricing, quotes, production orders, and receipts, plus Meta's AI for first contact. Authenticated REST API on Oracle Cloud.", "React, Vite, Node.js, Express, SQLite, Google Maps, PDFKit"],
+      ["Mosquiteira.com Management System", "In use", "Takes each customer from first contact to payment. Cut manual work from 4–5 hours to about 30 minutes per customer (estimate), with automatic pricing, quotes, production orders, and receipts, plus Meta's AI for first contact. Authenticated REST API on Oracle Cloud.", "React, Vite, Node.js, Express, SQLite, Leaflet, PDFKit"],
       ["E-Clinic", "Personal project, discontinued", "SaaS platform for dental clinics, with scheduling, patient records, finance, role-based access, and subscriptions.", "Next.js, TypeScript, Supabase, PostgreSQL, Stripe, Twilio"],
       ["Tax Incentives in Santos", "Data analysis", "Processing and analysis of public data, with a dashboard on how tax incentives are distributed.", "Python, Pandas, Jupyter, Chart.js"],
     ],

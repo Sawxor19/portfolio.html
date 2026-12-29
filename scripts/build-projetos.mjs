@@ -15,7 +15,7 @@ import sanitizeHtml from "sanitize-html";
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 const CACHE = "dados/github.json";
 const MANIFEST = "dados/paginas-geradas.json";
-const VERSION = "20261229y";
+const VERSION = "20261229z";
 const TECH_CONFIG = "tecnologias.config.json";
 const TECH_SPRITE = "assets/tecnologias.svg";
 const FONT = "https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Inter+Tight:wght@400;500;600&display=swap";
@@ -348,7 +348,9 @@ function listing({ items, sections, active, l }) {
 function gallery(p, l) {
   if (!p.imagens?.length) return "";
   const t = T[l];
-  return `<section class="project-block">
+  // Galeria com maioria de telas largas: no celular o quadro fica 16:9, sem sobra embaixo.
+  const wide = p.imagens.filter((i) => i.largura / i.altura >= 1.6).length * 2 > p.imagens.length;
+  return `<section class="project-block${wide ? " project-block-wide" : ""}">
       <div class="project-shot-header"><h2>${t.images}</h2>
         <div class="project-shot-toolbar">
           <div class="project-shot-count"><span data-shot-current>01</span><span>/</span><span data-shot-total>${String(p.imagens.length).padStart(2, "0")}</span></div>

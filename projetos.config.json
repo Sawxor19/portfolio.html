@@ -289,7 +289,7 @@
     {
       "slug": "sistema-mosquiteira",
       "destaque": true,
-      "capa": "assets/mosquiteira-sistema/painel.webp",
+      "capa": "assets/mosquiteira-sistema/capa-agenda.webp",
       "secoes": [
         "mosquiteira",
         "sistemas"
@@ -332,7 +332,8 @@
         "Vite",
         "React Router",
         "CSS modular",
-        "Maps JavaScript API",
+        "Leaflet",
+        "OpenStreetMap",
         "Node.js",
         "Express",
         "SQLite",
@@ -439,172 +440,133 @@
       ],
       "imagens": [
         {
-          "arquivo": "assets/mosquiteira-sistema/painel.webp",
-          "largura": 946,
-          "altura": 883,
+          "arquivo": "assets/mosquiteira-sistema/acesso.webp",
+          "largura": 1280,
+          "altura": 720,
           "alt": {
-            "pt": "Painel principal do sistema Mosquiteira.com",
-            "en": "Mosquiteira.com Management System main dashboard"
+            "pt": "Acesso ao sistema Mosquiteira.com",
+            "en": "Mosquiteira.com system login"
           },
           "legenda": {
-            "pt": "Painel principal com acesso aos módulos em formato de apps, topo com logo, usuário logado e saída segura.",
-            "en": "Main dashboard with app-style access to every module, the company logo, signed-in user, and secure sign-out."
+            "pt": "O acesso é restrito: cada colaborador entra com seu usuário e sua senha.",
+            "en": "Access is restricted: each team member signs in with a username and password."
           }
         },
         {
-          "arquivo": "assets/mosquiteira-sistema/clientes.webp",
-          "largura": 1001,
-          "altura": 314,
+          "arquivo": "assets/mosquiteira-sistema/prioridades.webp",
+          "largura": 1280,
+          "altura": 720,
           "alt": {
-            "pt": "Lista de clientes do sistema Mosquiteira.com",
-            "en": "Mosquiteira.com customer list"
+            "pt": "Prioridades do dia no sistema Mosquiteira.com",
+            "en": "Daily priorities in the Mosquiteira.com system"
           },
           "legenda": {
-            "pt": "Gestão de clientes com busca, leitura rápida de cadastro e acesso aos detalhes comerciais.",
-            "en": "Customer management with search, at-a-glance registration details, and access to sales information."
+            "pt": "O painel reúne os compromissos do dia, os atendimentos que pedem uma ação e os pedidos em produção.",
+            "en": "The dashboard brings together the day's appointments, customers waiting for action, and orders in production."
           }
         },
         {
-          "arquivo": "assets/mosquiteira-sistema/orcamentos.webp",
-          "largura": 1001,
-          "altura": 432,
+          "arquivo": "assets/mosquiteira-sistema/etapas.webp",
+          "largura": 1280,
+          "altura": 720,
           "alt": {
-            "pt": "Lista de orçamentos do sistema Mosquiteira.com",
-            "en": "Mosquiteira.com quote list"
+            "pt": "Etapas de cada atendimento no sistema Mosquiteira.com",
+            "en": "Stages of each job in the Mosquiteira.com system"
           },
           "legenda": {
-            "pt": "Lista de orçamentos para acompanhar solicitações, status e histórico do atendimento.",
-            "en": "Quote list for tracking requests, statuses, and customer service history."
+            "pt": "A linha do tempo mostra em que etapa está cada pedido, do cadastro à finalização.",
+            "en": "The timeline shows which stage each order is in, from registration to completion."
           }
         },
         {
-          "arquivo": "assets/mosquiteira-sistema/novo-orcamento.webp",
-          "largura": 910,
-          "altura": 783,
+          "arquivo": "assets/mosquiteira-sistema/aprovacao.webp",
+          "largura": 1280,
+          "altura": 720,
           "alt": {
-            "pt": "Criação de novo orçamento no sistema Mosquiteira.com",
-            "en": "Creating a new quote in the Mosquiteira.com system"
+            "pt": "Orçamentos e aprovação do cliente no sistema Mosquiteira.com",
+            "en": "Quotes and customer approval in the Mosquiteira.com system"
           },
           "legenda": {
-            "pt": "Fluxo de novo orçamento com dados do cliente, itens, medidas e cálculo para reduzir retrabalho comercial.",
-            "en": "New quote workflow with customer details, items, measurements, and calculations to reduce sales rework."
+            "pt": "Os filtros separam as propostas que aguardam decisão dos pedidos em produção, prontos ou finalizados.",
+            "en": "Filters separate quotes awaiting a decision from orders in production, ready, or completed."
           }
         },
         {
-          "arquivo": "assets/mosquiteira-sistema/item-orcamento.webp",
-          "largura": 846,
-          "altura": 661,
+          "arquivo": "assets/mosquiteira-sistema/agenda-mapa.webp",
+          "largura": 1280,
+          "altura": 720,
           "alt": {
-            "pt": "Edição de item de orçamento no sistema Mosquiteira.com",
-            "en": "Editing a quote item in the Mosquiteira.com system"
+            "pt": "Agenda e mapa de visitas no sistema Mosquiteira.com",
+            "en": "Schedule and visit map in the Mosquiteira.com system"
           },
           "legenda": {
-            "pt": "Edição detalhada dos itens do orçamento, mantendo medidas, materiais e valores organizados no mesmo fluxo.",
-            "en": "Detailed quote-item editing that keeps measurements, materials, and prices organized in one workflow."
+            "pt": "O calendário indica os compromissos de cada data, e o mapa ajuda a planejar as visitas.",
+            "en": "The calendar shows how many appointments each day has, and the map helps plan visits."
           }
         },
         {
-          "arquivo": "assets/mosquiteira-sistema/agenda.webp",
-          "largura": 1003,
-          "altura": 877,
+          "arquivo": "assets/mosquiteira-sistema/materiais.webp",
+          "largura": 1280,
+          "altura": 720,
           "alt": {
-            "pt": "Agenda operacional do sistema Mosquiteira.com",
-            "en": "Mosquiteira.com operations schedule"
+            "pt": "Materiais de cada modelo no sistema Mosquiteira.com",
+            "en": "Materials for each model in the Mosquiteira.com system"
           },
           "legenda": {
-            "pt": "Agenda operacional para organizar visitas, instalações, compromissos e etapas do atendimento.",
-            "en": "Operations calendar for organizing visits, installations, appointments, and service stages."
+            "pt": "O catálogo lista os materiais usados em cada modelo de tela.",
+            "en": "The catalog lists the materials used in each screen model."
           }
         },
         {
-          "arquivo": "assets/mosquiteira-sistema/mapa.webp",
-          "largura": 999,
-          "altura": 875,
+          "arquivo": "assets/mosquiteira-sistema/controle-estoque.webp",
+          "largura": 1280,
+          "altura": 720,
           "alt": {
-            "pt": "Mapa e logística do sistema Mosquiteira.com",
-            "en": "Mosquiteira.com map and logistics module"
+            "pt": "Controle de estoque no sistema Mosquiteira.com",
+            "en": "Inventory control in the Mosquiteira.com system"
           },
           "legenda": {
-            "pt": "Módulo de mapa e logística com apoio da Maps JavaScript API para leitura territorial e planejamento de deslocamentos.",
-            "en": "Map and logistics module powered by the Maps JavaScript API for territory analysis and route planning."
+            "pt": "A equipe compara o saldo com a quantidade mínima. Ao aprovar um orçamento, o sistema desconta as barras.",
+            "en": "The team compares stock against the minimum quantity. When a quote is approved, the system deducts the bars."
           }
         },
         {
-          "arquivo": "assets/mosquiteira-sistema/estoque.webp",
-          "largura": 900,
-          "altura": 778,
+          "arquivo": "assets/mosquiteira-sistema/fila-producao.webp",
+          "largura": 1280,
+          "altura": 720,
           "alt": {
-            "pt": "Controle de estoque do sistema Mosquiteira.com",
-            "en": "Mosquiteira.com inventory control"
+            "pt": "Fila de produção no sistema Mosquiteira.com",
+            "en": "Production queue in the Mosquiteira.com system"
           },
           "legenda": {
-            "pt": "Controle de estoque para materiais e insumos, preparando base para alertas e reposição inteligente.",
-            "en": "Inventory control for materials and supplies, establishing a foundation for alerts and smart replenishment."
+            "pt": "Os pedidos aprovados e os concluídos aparecem em listas separadas.",
+            "en": "Approved and completed orders appear in separate lists."
           }
         },
         {
-          "arquivo": "assets/mosquiteira-sistema/dashboard-financeiro.webp",
-          "largura": 901,
-          "altura": 696,
+          "arquivo": "assets/mosquiteira-sistema/taxas-cartao.webp",
+          "largura": 1280,
+          "altura": 720,
           "alt": {
-            "pt": "Dashboard financeiro do sistema Mosquiteira.com",
-            "en": "Mosquiteira.com financial dashboard"
+            "pt": "Taxas das máquinas de cartão no sistema Mosquiteira.com",
+            "en": "Card terminal fees in the Mosquiteira.com system"
           },
           "legenda": {
-            "pt": "Dashboard financeiro com visão de contas, indicadores e acompanhamento da saúde operacional.",
-            "en": "Financial dashboard with account summaries, indicators, and operational health monitoring."
+            "pt": "Cada máquina tem uma taxa de débito e campos de crédito para vendas de 1 a 12 parcelas.",
+            "en": "Each terminal has a debit fee and credit fields for sales in 1 to 12 installments."
           }
         },
         {
-          "arquivo": "assets/mosquiteira-sistema/contas-a-pagar.webp",
-          "largura": 895,
-          "altura": 790,
+          "arquivo": "assets/mosquiteira-sistema/fechamento.webp",
+          "largura": 1280,
+          "altura": 720,
           "alt": {
-            "pt": "Contas a pagar no sistema Mosquiteira.com",
-            "en": "Accounts payable in the Mosquiteira.com system"
+            "pt": "Fechamento financeiro do mês no sistema Mosquiteira.com",
+            "en": "Monthly financial closing in the Mosquiteira.com system"
           },
           "legenda": {
-            "pt": "Contas a pagar para controlar compromissos financeiros e reduzir perda de prazos.",
-            "en": "Accounts payable management for controlling financial commitments and preventing missed due dates."
-          }
-        },
-        {
-          "arquivo": "assets/mosquiteira-sistema/contas-a-receber.webp",
-          "largura": 897,
-          "altura": 791,
-          "alt": {
-            "pt": "Contas a receber no sistema Mosquiteira.com",
-            "en": "Accounts receivable in the Mosquiteira.com system"
-          },
-          "legenda": {
-            "pt": "Contas a receber para acompanhar entradas previstas, recebimentos e pendências.",
-            "en": "Accounts receivable management for tracking expected income, completed payments, and outstanding balances."
-          }
-        },
-        {
-          "arquivo": "assets/mosquiteira-sistema/maquina-cartao.webp",
-          "largura": 901,
-          "altura": 640,
-          "alt": {
-            "pt": "Controle de máquinas de cartão no sistema Mosquiteira.com",
-            "en": "Card terminal management in the Mosquiteira.com system"
-          },
-          "legenda": {
-            "pt": "Controle de máquinas de cartão e operações financeiras ligadas aos recebimentos.",
-            "en": "Card terminal and payment-operation management connected to incoming payments."
-          }
-        },
-        {
-          "arquivo": "assets/mosquiteira-sistema/producao.webp",
-          "largura": 905,
-          "altura": 723,
-          "alt": {
-            "pt": "Módulo de produção do sistema Mosquiteira.com",
-            "en": "Mosquiteira.com production module"
-          },
-          "legenda": {
-            "pt": "Módulo de produção para acompanhar execução, etapas internas e evolução dos pedidos.",
-            "en": "Production module for monitoring execution, internal stages, and order progress."
+            "pt": "A equipe compara os recebimentos confirmados com as despesas pagas no mês.",
+            "en": "The team compares confirmed payments with expenses paid during the month."
           }
         }
       ],
@@ -677,8 +639,8 @@
             "en": "4. Quote"
           },
           "texto": {
-            "pt": "O sistema calcula o preço, gera o PDF e envia ao cliente automaticamente. Antes, o cálculo e o orçamento eram feitos à mão.",
-            "en": "The system calculates the price, generates the PDF, and sends it to the customer automatically. The calculation and the quote used to be done by hand."
+            "pt": "O sistema calcula o preço, gera o PDF e envia ao cliente automaticamente. Só a tela de recolher tem valor manual. Antes, o cálculo e o orçamento eram feitos à mão.",
+            "en": "The system calculates the price, generates the PDF, and sends it to the customer automatically. Only the retractable screen is priced manually. The calculation and the quote used to be done by hand."
           }
         },
         {

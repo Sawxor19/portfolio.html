@@ -78,6 +78,8 @@
       "nome": {"pt": "APIs e serviços digitais", "en": "APIs and digital services"},
       "itens": [
         {"nome": "Google Maps", "icone": "googlemaps"},
+        {"nome": "Leaflet", "icone": "leaflet"},
+        {"nome": "OpenStreetMap", "icone": "openstreetmap"},
         {"nome": "Stripe", "icone": "stripe"},
         {"nome": "Twilio", "icone": "twilio"},
         {"nome": "WhatsApp", "icone": "whatsapp"},
