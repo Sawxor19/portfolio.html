@@ -15,7 +15,7 @@ import sanitizeHtml from "sanitize-html";
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 const CACHE = "dados/github.json";
 const MANIFEST = "dados/paginas-geradas.json";
-const VERSION = "20261229z";
+const VERSION = "20261230a";
 const TECH_CONFIG = "tecnologias.config.json";
 const TECH_SPRITE = "assets/tecnologias.svg";
 const FONT = "https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Inter+Tight:wght@400;500;600&display=swap";

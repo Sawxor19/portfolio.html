@@ -214,8 +214,8 @@
   position: relative;
   display: grid;
   overflow: hidden;
-  grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr);
-  margin-bottom: 40px;
+  grid-template-columns: 220px minmax(0, 1fr);
+  margin-bottom: 28px;
   border: 1px solid var(--line);
   background: #fff;
 }
@@ -224,14 +224,37 @@
   display: flex;
   flex-direction: column;
   align-items: flex-start;
-  gap: 14px;
-  padding: clamp(24px, 3vw, 40px);
+  gap: 8px;
+  padding: 20px 28px;
+}
+
+.project-feature .project-badges {
+  margin: 0;
+}
+
+.project-feature .project-results {
+  display: grid;
+  width: 100%;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+  margin-top: 4px;
+}
+
+.project-feature .project-results dt {
+  font-size: 1.25rem;
+}
+
+.project-feature .project-results dd {
+  max-width: none;
+  margin-top: 2px;
+  font-size: 0.8rem;
+  line-height: 1.45;
 }
 
 .project-feature h3 {
-  font-size: clamp(1.6rem, 2.6vw, 2.2rem);
-  letter-spacing: -0.04em;
-  line-height: 1.1;
+  font-size: 1.45rem;
+  letter-spacing: -0.035em;
+  line-height: 1.15;
 }
 
 .project-feature h3 a::after {
@@ -243,29 +266,28 @@
 
 .project-feature-info > p:not(.project-badges) {
   color: var(--muted);
+  font-size: 0.92rem;
 }
 
 .project-feature-link {
-  margin-top: auto;
-  padding-top: 6px;
   color: var(--copper);
-  font-size: 0.92rem;
+  font-size: 0.86rem;
   font-weight: 600;
 }
 
 .project-feature-shot {
-  position: relative;
-  min-height: 330px;
-  border-left: 1px solid var(--line);
+  display: grid;
+  order: -1;
+  padding: 24px;
+  place-items: center;
+  border-right: 1px solid var(--line);
 }
 
 .project-feature-shot img {
-  position: absolute;
-  inset: 0;
+  display: block;
   width: 100%;
-  height: 100%;
-  object-fit: cover;
-  object-position: top;
+  max-height: 90px;
+  object-fit: contain;
 }
 
 .repo-badge.repo-badge-featured {
@@ -307,10 +329,42 @@
     grid-template-columns: minmax(0, 1fr);
   }
 
+  .project-feature-info {
+    padding: 16px 18px;
+  }
+
+  /* No celular, os resultados já resumem o projeto. */
+  .project-feature-info > p:not(.project-badges) {
+    display: none;
+  }
+
   .project-feature-shot {
-    min-height: 210px;
-    border-top: 1px solid var(--line);
-    border-left: 0;
+    padding: 14px 18px;
+    border-right: 0;
+    border-bottom: 1px solid var(--line);
+    justify-items: start;
+  }
+
+  .project-feature-shot img {
+    width: auto;
+    max-width: 100%;
+    height: 34px;
+  }
+
+  .project-feature .project-results {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 8px;
+  }
+
+  .project-feature .project-results > div {
+    display: grid;
+    align-items: baseline;
+    grid-template-columns: 124px minmax(0, 1fr);
+    gap: 10px;
+  }
+
+  .project-feature .project-results dt {
+    font-size: 1.05rem;
   }
 }
 
