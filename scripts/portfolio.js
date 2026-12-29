@@ -175,6 +175,8 @@
       ".academic-card",
       ".project-showcase-head",
       ".tech-group",
+      ".tech-main",
+      ".project-feature",
       ".contact-intro",
       ".contact-card",
       ".project-detail-topbar",
@@ -256,7 +258,7 @@
     hero.addEventListener("pointerleave", () => light.classList.remove("is-on"));
   }
 
-  // No celular, cada grupo de tecnologias abre ao toque. O primeiro começa aberto.
+  // No celular, cada grupo de tecnologias abre ao toque. Os principais ficam sempre à vista.
   function initTechGroups() {
     const groups = Array.from(document.querySelectorAll(".tech-group"));
     if (!groups.length) return;
@@ -284,7 +286,7 @@
         button.setAttribute("aria-controls", list.id);
         button.addEventListener("click", () => setOpen(group, group.classList.contains("is-collapsed")));
         title.replaceChildren(button);
-        setOpen(group, index === 0);
+        setOpen(group, false);
       });
     };
 

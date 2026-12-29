@@ -95,8 +95,8 @@
       ],
       "repo": "projeto.mosquiteira",
       "nome": {
-        "pt": "projeto.mosquiteira",
-        "en": "projeto.mosquiteira"
+        "pt": "Calculadora de orçamentos em Python",
+        "en": "Quote calculator in Python"
       },
       "descricao": {
         "pt": "Automação em Python que calcula orçamentos de telas mosquiteiras a partir das medidas e do ambiente.",
@@ -116,8 +116,8 @@
         "en": "A tool that takes height, width, and room, calculates area and price, and lets the user copy the formatted quote to send."
       },
       "papel": {
-        "pt": "Desenvolvi o projeto sozinho, com auxílio de IA.",
-        "en": "I developed the project on my own, with AI assistance."
+        "pt": "Levei para o código as regras de preço e os cômodos usados na rotina da empresa. Criei a interface, o cadastro de clientes em SQLite e o texto pronto para enviar pelo WhatsApp.",
+        "en": "I turned the company’s pricing rules and everyday room types into code. I built the interface, the customer database in SQLite, and the text ready to send on WhatsApp."
       },
       "tecnologiasDetalhe": [
         "Python",
@@ -132,8 +132,8 @@
       ],
       "repo": "projeto-mosquiteira",
       "nome": {
-        "pt": "projeto-mosquiteira",
-        "en": "projeto-mosquiteira"
+        "pt": "Orçamento online pelo WhatsApp",
+        "en": "Online quotes via WhatsApp"
       },
       "descricao": {
         "pt": "Orçamento de telas mosquiteiras no navegador, com cálculo automático e envio pelo WhatsApp.",
@@ -153,8 +153,8 @@
         "en": "The goal was to reduce the time between a customer request and quote delivery by creating a more direct, repeatable workflow that relies less on manual execution for each interaction."
       },
       "papel": {
-        "pt": "Desenvolvi o projeto sozinho, com auxílio de IA.",
-        "en": "I developed the project on my own, with AI assistance."
+        "pt": "Programei o cálculo de cada tipo de tela (removível, de correr e troca de tecido), o total que se atualiza a cada alteração e a mensagem pronta para o WhatsApp.",
+        "en": "I coded the calculation for each screen type (removable, sliding, and fabric replacement), a total that updates with every change, and the ready-made WhatsApp message."
       },
       "enderecosAntigos": [
         "orçamentos",
@@ -252,8 +252,8 @@
       ],
       "repo": "site-mosquiteira.com",
       "nome": {
-        "pt": "site-mosquiteira.com",
-        "en": "site-mosquiteira.com"
+        "pt": "Site da Mosquiteira.com",
+        "en": "Mosquiteira.com website"
       },
       "descricao": {
         "pt": "Site da Mosquiteira.com, com catálogo e pedido de orçamento por fotos no WhatsApp.",
@@ -273,8 +273,8 @@
         "en": "Customers send photos and initial measurements over WhatsApp and get a quote online. The site also presents the models and explains each step, from on-site checks to installation."
       },
       "papel": {
-        "pt": "Desenvolvi o projeto sozinho, com auxílio de IA.",
-        "en": "I developed the project on my own, with AI assistance."
+        "pt": "Cuidei do projeto inteiro: páginas dos modelos, pedido de orçamento por fotos no WhatsApp, adaptação para celular e publicação automática com GitHub Actions.",
+        "en": "I handled the whole project: product pages, photo-based quote requests via WhatsApp, mobile layout, and automated publishing with GitHub Actions."
       },
       "tecnologiasDetalhe": [
         "React",
@@ -288,18 +288,20 @@
     },
     {
       "slug": "sistema-mosquiteira",
+      "destaque": true,
+      "capa": "assets/mosquiteira-sistema/painel.webp",
       "secoes": [
         "mosquiteira",
         "sistemas"
       ],
       "repo": null,
       "nome": {
-        "pt": "sistema-mosquiteira.com",
-        "en": "sistema-mosquiteira.com"
+        "pt": "Sistema de gestão Mosquiteira.com",
+        "en": "Mosquiteira.com management system"
       },
       "descricao": {
-        "pt": "Sistema interno que reúne clientes, orçamentos, agenda, logística, estoque, financeiro e produção.",
-        "en": "Internal system covering customers, quotes, scheduling, logistics, inventory, finance, and production."
+        "pt": "Sistema interno que leva cada cliente do primeiro contato ao pagamento, com orçamentos, agenda, produção e financeiro em um só lugar.",
+        "en": "Internal system that takes each customer from first contact to payment, with quotes, scheduling, production, and finance in one place."
       },
       "privado": true,
       "linguagem": "JavaScript",
@@ -310,16 +312,16 @@
         "SQLite"
       ],
       "problema": {
-        "pt": "As rotinas comerciais e administrativas dependiam de planilhas, mensagens e controles soltos.",
-        "en": "Sales and administrative routines relied on spreadsheets, messages, and scattered records."
+        "pt": "Cada cliente passava por telefone, papel e planilhas até o serviço terminar. Pela minha estimativa, esse caminho somava de 4 a 5 horas por cliente, com os dados espalhados.",
+        "en": "Each customer went through phone calls, paper, and spreadsheets until the job was done. By my estimate, that added up to 4 to 5 hours per customer, with data scattered along the way."
       },
       "solucao": {
-        "pt": "O sistema foi desenhado para transformar rotinas comerciais e administrativas da Mosquiteira.com em um painel único, com módulos que funcionam como apps internos para cada área da operação.",
-        "en": "The system was designed to turn Mosquiteira.com's sales and administrative routines into a single dashboard, with modules that work as internal apps for each area of the operation."
+        "pt": "Uma única aplicação acompanha as sete etapas do processo. O que é digitado uma vez segue para a etapa seguinte, os dados ficam centralizados e o armazenamento em nuvem é pequeno.",
+        "en": "A single application follows all seven steps of the process. Data entered once moves on to the next step, everything is centralized, and cloud storage use stays small."
       },
       "papel": {
-        "pt": "Levantamento de requisitos diretamente com a operação e desenvolvimento das funcionalidades de clientes, orçamentos, agenda, serviços e localização.",
-        "en": "Gathered requirements directly from the operations team and developed the customer, quote, scheduling, service, and location features."
+        "pt": "Comecei desenhando o processo no papel, com um objetivo: guardar todos os dados em um só lugar. Depois levantei os requisitos com a operação e desenvolvi clientes, orçamentos, agenda, serviços e localização.",
+        "en": "I started by mapping the process on paper with one goal: keeping all data in one place. I then gathered requirements from the team and developed customers, quotes, scheduling, services, and location features."
       },
       "enderecosAntigos": [
         "mosquiteira.com-sistema",
@@ -605,6 +607,100 @@
             "en": "Production module for monitoring execution, internal stages, and order progress."
           }
         }
+      ],
+      "resultados": [
+        {
+          "valor": {
+            "pt": "7 etapas",
+            "en": "7 steps"
+          },
+          "texto": {
+            "pt": "do primeiro contato ao pagamento, em um só sistema",
+            "en": "from first contact to payment, in one system"
+          }
+        },
+        {
+          "valor": {
+            "pt": "3 automações",
+            "en": "3 automations"
+          },
+          "texto": {
+            "pt": "atendimento inicial, orçamento em PDF e pedido de produção",
+            "en": "first contact, PDF quotes, and production orders"
+          }
+        }
+      ],
+      "processo": [
+        {
+          "titulo": {
+            "pt": "1. Atendimento",
+            "en": "1. First contact"
+          },
+          "texto": {
+            "pt": "Um chatbot com instruções de secretariado conversa com o cliente. Antes, era tudo manual.",
+            "en": "A chatbot with secretarial instructions talks to the customer. It used to be fully manual."
+          }
+        },
+        {
+          "titulo": {
+            "pt": "2. Agendamento da visita",
+            "en": "2. Visit scheduling"
+          },
+          "texto": {
+            "pt": "Continua com uma pessoa, que combina a data com o cliente.",
+            "en": "Still handled by a person, who sets the date with the customer."
+          }
+        },
+        {
+          "titulo": {
+            "pt": "3. Visita e medidas",
+            "en": "3. Visit and measurements"
+          },
+          "texto": {
+            "pt": "Os dados do orçamento são inseridos direto no celular, no local.",
+            "en": "Quote data is entered on a smartphone, on site."
+          }
+        },
+        {
+          "titulo": {
+            "pt": "4. Orçamento",
+            "en": "4. Quote"
+          },
+          "texto": {
+            "pt": "O PDF é gerado e enviado ao cliente automaticamente. Antes, era feito à mão.",
+            "en": "The PDF is generated and sent to the customer automatically. It used to be done by hand."
+          }
+        },
+        {
+          "titulo": {
+            "pt": "5. Aprovação e pedido",
+            "en": "5. Approval and order"
+          },
+          "texto": {
+            "pt": "Ao aprovar, as medidas seguem sozinhas para a produção. Antes, iam escritas em papel.",
+            "en": "Once approved, the measurements go to production automatically. They used to be written on paper."
+          }
+        },
+        {
+          "titulo": {
+            "pt": "6. Produção",
+            "en": "6. Production"
+          },
+          "texto": {
+            "pt": "O sistema registra o que foi produzido e quanto foi gasto, e libera o agendamento da instalação.",
+            "en": "The system records what was produced and how much was spent, then clears the job for installation scheduling."
+          }
+        },
+        {
+          "titulo": {
+            "pt": "7. Instalação e pagamento",
+            "en": "7. Installation and payment"
+          },
+          "texto": {
+            "pt": "Basta dar baixa no sistema, e tudo fica no banco de dados. Antes, era preciso preencher planilhas.",
+            "en": "The job is simply marked as done, and everything is stored in the database. It used to require filling in spreadsheets."
+          }
+        }
       ]
     },
     {
@@ -642,8 +738,8 @@
         "en": "Data cleaning, IPCA inflation adjustment, institutional mapping, quality checks, and a dashboard that works offline."
       },
       "papel": {
-        "pt": "Desenvolvi o projeto sozinho, com auxílio de IA.",
-        "en": "I developed the project on my own, with AI assistance."
+        "pt": "Montei o tratamento das bases, a correção pelo IPCA e a harmonização dos órgãos entre 2014 e 2025. Separei o código em etapas e escrevi testes automatizados para conferir o processo.",
+        "en": "I built the data processing, the inflation adjustment (IPCA), and the matching of government bodies between 2014 and 2025. I split the code into stages and wrote automated tests to check the process."
       },
       "tecnologiasDetalhe": [
         "Python",
@@ -688,8 +784,8 @@
         "en": "The work combines data exploration, methodological interpretation, and dashboard design to highlight concentration, dominant sectors, benefit types, and the limits of what can and cannot be inferred directly from the dataset."
       },
       "papel": {
-        "pt": "Desenvolvi o projeto sozinho, com auxílio de IA.",
-        "en": "I developed the project on my own, with AI assistance."
+        "pt": "Fiz a limpeza e a análise da base em Python e criei o painel. Também deixei claro o limite dos dados: sozinhos, eles não medem perda de arrecadação da Prefeitura.",
+        "en": "I cleaned and analyzed the dataset in Python and created the dashboard. I also made the limits of the data clear: on its own, it does not measure revenue lost by the city."
       },
       "enderecosAntigos": [
         "renunciasfiscais",
@@ -834,8 +930,8 @@
         "en": "Synchronized map, ranking, and filters, with CSV export and a link to share the current view."
       },
       "papel": {
-        "pt": "Desenvolvi o projeto sozinho, com auxílio de IA.",
-        "en": "I developed the project on my own, with AI assistance."
+        "pt": "Criei o mapa com os limites municipais do IBGE, o ranking e os filtros sincronizados, a exportação em CSV e os testes automatizados.",
+        "en": "I created the map with official municipal boundaries (IBGE), the synchronized ranking and filters, the CSV export, and the automated tests."
       },
       "tecnologiasDetalhe": [
         "React",
@@ -883,8 +979,8 @@
         "en": "The project organizes a dense subject in a friendlier interface designed to make reading, navigation, and comprehension easier for different audiences."
       },
       "papel": {
-        "pt": "Desenvolvi o projeto sozinho, com auxílio de IA.",
-        "en": "I developed the project on my own, with AI assistance."
+        "pt": "Organizei o conteúdo em seções navegáveis, montei os gráficos a partir de dados em CSV e preparei os controles para teclado e leitores de tela.",
+        "en": "I organized the content into navigable sections, built the charts from CSV data, and prepared the controls for keyboard and screen-reader use."
       },
       "enderecosAntigos": [
         "reformaagraria",
@@ -1163,8 +1259,8 @@
       },
       "solucao": null,
       "papel": {
-        "pt": "Desenvolvi o projeto sozinho, com auxílio de IA.",
-        "en": "I developed the project on my own, with AI assistance."
+        "pt": "Organizei o conteúdo do trabalho em uma página ilustrada e programei as interações em JavaScript.",
+        "en": "I organized the assignment’s content into an illustrated page and coded its interactions in JavaScript."
       }
     },
     {
@@ -1199,8 +1295,8 @@
       },
       "solucao": null,
       "papel": {
-        "pt": "Fiz o trabalho sozinho, com auxílio de IA.",
-        "en": "I did the work on my own, with AI assistance."
+        "pt": "Pesquisei o tema e organizei o texto.",
+        "en": "I researched the topic and organized the text."
       }
     },
     {
@@ -1240,8 +1336,8 @@
         "en": "E-Clinic was designed to bring a dental clinic's core routines into one platform, connecting scheduling, patient records, finance, permissions, and operational visibility."
       },
       "papel": {
-        "pt": "Desenvolvi o projeto sozinho, com auxílio de IA.",
-        "en": "I developed the project on my own, with AI assistance."
+        "pt": "Cuidei do produto inteiro: dados separados por clínica, permissões por perfil, assinaturas com Stripe e verificação por e-mail e SMS. No cadastro, o CPF é guardado como hash, nunca em texto puro.",
+        "en": "I handled the whole product: data separated by clinic, role-based permissions, Stripe subscriptions, and email and SMS verification. At sign-up, the CPF (Brazilian taxpayer ID) is stored as a hash, never in plain text."
       },
       "enderecosAntigos": [
         "e-clinic",
@@ -1765,8 +1861,8 @@
         "en": "Patients enter their CPF at the kiosk, the API checks the registry, and reception sees the queue in order of arrival."
       },
       "papel": {
-        "pt": "Desenvolvi o projeto sozinho, com auxílio de IA.",
-        "en": "I developed the project on my own, with AI assistance."
+        "pt": "Construí a API em NestJS e as telas em React. A chegada só é registrada depois que o cadastro confirma o paciente, e cada tipo de falha tem uma resposta própria. Incluí Docker e testes automatizados.",
+        "en": "I built the NestJS API and the React screens. An arrival is only recorded after the registry confirms the patient, and each type of failure has its own response. I included Docker and automated tests."
       },
       "tecnologiasDetalhe": [
         "NestJS",

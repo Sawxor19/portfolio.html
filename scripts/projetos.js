@@ -13,7 +13,7 @@
   const normalize = (value) => (value || "").normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
   const index = new Map(rows.map((row) => [row, normalize(row.dataset.search)]));
   const byName = (a, b) => a.dataset.name.localeCompare(b.dataset.name, document.documentElement.lang);
-  const byDate = (a, b) => b.dataset.date.localeCompare(a.dataset.date) || byName(a, b);
+  const byDate = (a, b) => ("pin" in b.dataset) - ("pin" in a.dataset) || b.dataset.date.localeCompare(a.dataset.date) || byName(a, b);
 
   function readUrl() {
     const params = new URLSearchParams(window.location.search);

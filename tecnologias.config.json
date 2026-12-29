@@ -1,4 +1,5 @@
 {
+  "principais": ["typescript", "react", "nextdotjs", "nodedotjs", "python", "postgresql", "docker", "claude"],
   "grupos": [
     {
       "nome": {"pt": "Sistemas e infraestrutura", "en": "Systems and infrastructure"},

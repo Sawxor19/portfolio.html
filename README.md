@@ -60,6 +60,7 @@ Para adicionar um projeto, inclua um item em `projetos` no
   (`ativo`, `desativado`, `desenvolvimento`), `problema`, `solucao`, `papel`,
   `tecnologiasDetalhe`, `entregas`, `destaques`, `arquitetura`, `imagens` e
   `enderecosAntigos` (gera redirecionamento).
+- `"destaque": true` fixa o projeto no topo da lista; com `capa` (imagem), ele também aparece na home. `resultados` é uma lista de `{ "valor", "texto" }`. `processo` lista as etapas, com `{ "titulo", "texto" }`.
 - `logo`: `{ "arquivo", "alt", "preencher" }`. Sem ele, aparece o logo da primeira seção. `"preencher": true` ocupa o quadro inteiro.
 - O que estiver na configuração vale mais que o dado do GitHub.
 - A primeira seção da lista define o endereço do projeto.
@@ -92,5 +93,7 @@ npm run generate:og
 1. Salve o ícone, de uma cor só, em `assets/tecnologias/nome.svg`.
 2. Inclua `{ "nome": "Nome", "icone": "nome" }` no grupo certo de `tecnologias.config.json`.
 3. Rode `npm run build`.
+
+A lista `principais` define os ícones maiores do topo.
 
 Ícones: Simple Icons (CC0), Devicon (MIT) e símbolos genéricos próprios. As marcas pertencem aos respectivos donos.

@@ -15,7 +15,7 @@ import sanitizeHtml from "sanitize-html";
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 const CACHE = "dados/github.json";
 const MANIFEST = "dados/paginas-geradas.json";
-const VERSION = "20261229x";
+const VERSION = "20261229y";
 const TECH_CONFIG = "tecnologias.config.json";
 const TECH_SPRITE = "assets/tecnologias.svg";
 const FONT = "https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Inter+Tight:wght@400;500;600&display=swap";
@@ -28,7 +28,7 @@ const T = {
   pt: {
     lang: "pt-BR", file: "index.html", home: "/index.html", anchors: ["inicio", "sobre", "formacao", "projetos", "skills", "contato"],
     nav: ["Início", "Sobre", "Formação", "Projetos", "Skills", "Contato"], talk: "FALE COMIGO", other: "EN", navLabel: "Navegação principal",
-    projects: "Projetos", all: "Todos", allTitle: "Todos os repositórios", intro: "Repositórios organizados por área. Escolha uma seção ou busque por nome, descrição e tecnologia.",
+    projects: "Projetos", all: "Todos", allTitle: "Todos os repositórios", intro: "Repositórios organizados por área. Escolha uma seção ou busque por nome, descrição e tecnologia.", credit: "Projetos desenvolvidos por mim, com auxílio de IA.", featured: "Destaque", details: "Ver o projeto", results: "Resultados", process: "O processo, etapa por etapa", mainTech: "Principais", allTech: "Todas, por área",
     count: (n) => `${n} ${n === 1 ? "repositório" : "repositórios"}`, seeAll: "Ver todos os projetos", sections: "Seções",
     search: "Buscar por nome, descrição ou tecnologia", language: "Linguagem", anyLanguage: "Todas as linguagens", sort: "Ordenar", recent: "Mais recentes", byName: "Nome (A–Z)",
     emptyTitle: "Nenhum projeto encontrado", empty: "Tente outro termo ou remova os filtros.", clear: "Limpar filtros",
@@ -40,7 +40,7 @@ const T = {
   en: {
     lang: "en", file: "index-en.html", home: "/index-en.html", anchors: ["home", "about", "education", "projects", "skills", "contact"],
     nav: ["Home", "About", "Education", "Projects", "Skills", "Contact"], talk: "LET'S TALK", other: "PT", navLabel: "Main navigation",
-    projects: "Projects", all: "All", allTitle: "All repositories", intro: "Repositories organized by area. Choose a section or search by name, description, and technology.",
+    projects: "Projects", all: "All", allTitle: "All repositories", intro: "Repositories organized by area. Choose a section or search by name, description, and technology.", credit: "Projects developed by me, with AI assistance.", featured: "Featured", details: "View project", results: "Results", process: "The process, step by step", mainTech: "Main technologies", allTech: "All, by area",
     count: (n) => `${n} ${n === 1 ? "repository" : "repositories"}`, seeAll: "View all projects", sections: "Sections",
     search: "Search by name, description, or technology", language: "Language", anyLanguage: "All languages", sort: "Sort", recent: "Most recent", byName: "Name (A–Z)",
     emptyTitle: "No projects found", empty: "Try another term or clear the filters.", clear: "Clear filters",
@@ -155,7 +155,7 @@ function buildModel(config, github) {
     return model;
   });
   const recent = (a, b) => (b.atualizado || "").localeCompare(a.atualizado || "") || tr(a.nome, "pt").localeCompare(tr(b.nome, "pt"));
-  projects.sort(recent);
+  projects.sort((a, b) => Boolean(b.destaque) - Boolean(a.destaque) || recent(a, b));
   const sections = config.secoes.map((s) => {
     const items = projects.filter((p) => p.secoes.includes(s.slug));
     const freq = new Map();
@@ -167,7 +167,7 @@ function buildModel(config, github) {
 
 /* ---------- Tecnologias ---------- */
 async function technologies() {
-  const { grupos } = await readJson(TECH_CONFIG);
+  const { principais = [], grupos } = await readJson(TECH_CONFIG);
   const symbols = new Map();
   for (const item of grupos.flatMap((g) => g.itens)) {
     if (!item.nome || !/^[a-z0-9-]+$/.test(item.icone || "")) throw new Error(`${TECH_CONFIG}: item sem "nome" ou com "icone" inválido (${item.nome || item.icone})`);
@@ -178,12 +178,18 @@ async function technologies() {
     if (!body) throw new Error(`${file}: SVG inválido`);
     symbols.set(item.icone, `<symbol id="${item.icone}"${attrs.replace(/\s(xmlns|width|height)="[^"]*"/g, "")}>${body.trim()}</symbol>`);
   }
+  const icon = (i) => `<svg aria-hidden="true"><use href="${TECH_SPRITE}?v=${VERSION}#${i.icone}"></use></svg>`;
+  const mains = principais.map((id) => {
+    const item = grupos.flatMap((g) => g.itens).find((i) => i.icone === id);
+    if (!item) throw new Error(`${TECH_CONFIG}: "${id}" está em "principais", mas não em um grupo`);
+    return item;
+  });
   return {
     sprite: `<svg xmlns="http://www.w3.org/2000/svg">\n${[...symbols.values()].join("\n")}\n</svg>\n`,
-    html: (l) => `<div class="tech-groups">\n${grupos.map((g) => `  <div class="tech-group">
+    html: (l) => `${mains.length ? `<h3 class="tech-label">${T[l].mainTech}</h3>\n<ul class="tech-main">\n${mains.map((i) => `  <li>${icon(i)}<span>${esc(tr(i.nome, l))}</span></li>`).join("\n")}\n</ul>\n<h3 class="tech-label">${T[l].allTech}</h3>\n` : ""}<div class="tech-groups">\n${grupos.map((g) => `  <div class="tech-group">
     <h3>${esc(tr(g.nome, l))}</h3>
     <ul>
-${g.itens.map((i) => `      <li><svg aria-hidden="true"><use href="${TECH_SPRITE}?v=${VERSION}#${i.icone}"></use></svg><span>${esc(tr(i.nome, l))}</span></li>`).join("\n")}
+${g.itens.map((i) => `      <li>${icon(i)}<span>${esc(tr(i.nome, l))}</span></li>`).join("\n")}
     </ul>
   </div>`).join("\n")}\n</div>`,
   };
@@ -263,7 +269,7 @@ ${sections.map((s) => `  <li class="project-section-row">
 
 function badges(p, l) {
   const t = T[l];
-  return `<span class="repo-badge">${p.privado ? t.private : t.public}</span>${p.status ? `<span class="repo-badge repo-status-${p.status}">${t.status[p.status]}</span>` : ""}`;
+  return `${p.destaque ? `<span class="repo-badge repo-badge-featured">${t.featured}</span>` : ""}<span class="repo-badge">${p.privado ? t.private : t.public}</span>${p.status ? `<span class="repo-badge repo-status-${p.status}">${t.status[p.status]}</span>` : ""}`;
 }
 
 function meta(p, l) {
@@ -274,6 +280,24 @@ function meta(p, l) {
   return out.join("");
 }
 
+const results = (p, l) => (p.resultados?.length ? `<dl class="project-results">${p.resultados.map((r) => `<div><dt>${esc(tr(r.valor, l))}</dt><dd>${esc(tr(r.texto, l))}</dd></div>`).join("")}</dl>` : "");
+
+// Projeto em destaque na home
+function feature(p, l) {
+  const t = T[l];
+  const name = tr(p.nome, l);
+  return `<article class="project-feature">
+  <div class="project-feature-info">
+    <p class="project-badges">${badges(p, l)}</p>
+    <h3><a href="${href(p.path, l)}">${esc(name)}</a></h3>
+    <p>${esc(tr(p.descricao, l))}</p>
+    ${results(p, l) || tags(p.tecnologias)}
+    <span class="project-feature-link" aria-hidden="true">${t.details} →</span>
+  </div>
+  <div class="project-feature-shot"><img src="/${esc(p.capa)}" alt="" loading="lazy" decoding="async"></div>
+</article>`;
+}
+
 const tags = (list) => (list.length ? `<ul class="repo-tags">${list.map((x) => `<li>${esc(x)}</li>`).join("")}</ul>` : "");
 
 function repoRow(p, l, sections) {
@@ -281,7 +305,7 @@ function repoRow(p, l, sections) {
   const name = tr(p.nome, l);
   const desc = tr(p.descricao, l);
   const links = [p.codigo && `<a href="${esc(p.codigo)}" target="_blank" rel="noreferrer" aria-label="${t.code}: ${esc(name)}">${t.code} ↗</a>`, p.demo && `<a href="${esc(p.demo)}" target="_blank" rel="noreferrer" aria-label="${t.demo}: ${esc(name)}">${t.demo} ↗</a>`].filter(Boolean).join("");
-  return `<li class="repo-row" data-repo data-name="${esc(name)}" data-lang="${esc(p.linguagem)}" data-date="${esc(p.atualizado)}" data-search="${esc([name, p.repo, desc, p.linguagem, ...p.tecnologias, ...(p.tecnologiasDetalhe || [])].filter(Boolean).join(" "))}">
+  return `<li class="repo-row" data-repo data-name="${esc(name)}" data-lang="${esc(p.linguagem)}" data-date="${esc(p.atualizado)}"${p.destaque ? " data-pin" : ""} data-search="${esc([name, p.repo, desc, p.linguagem, ...p.tecnologias, ...(p.tecnologiasDetalhe || [])].filter(Boolean).join(" "))}">
       ${projectLogo(p, sections, l, true)}
       <div class="repo-main">
         <h3><a href="${href(p.path, l)}">${esc(name)}</a> ${badges(p, l)}</h3>
@@ -352,6 +376,7 @@ function projectPage(p, sections, l) {
   const story = text(t.problem, p.problema) + text(t.solution, p.solucao) + text(t.role, p.papel) + (techs.length ? `<section class="project-block"><h2>${t.tech}</h2>${tags(techs)}</section>` : "");
   const readme = p.readme ? `<section class="project-block repo-readme"><h2>README</h2>${t.readmeNote ? `<p class="repo-readme-note">${t.readmeNote}</p>` : ""}<div class="repo-readme-body" lang="pt-BR">${p.readme}</div></section>` : "";
   const rest = [
+    pairs(t.process, p.processo),
     gallery(p, l),
     p.entregas?.length ? `<section class="project-block"><h2>${t.delivers}</h2><ul class="project-delivers">${p.entregas.map((x) => `<li>${esc(tr(x, l))}</li>`).join("")}</ul></section>` : "",
     pairs(t.highlights, p.destaques), pairs(t.architecture, p.arquitetura), readme,
@@ -367,6 +392,7 @@ function projectPage(p, sections, l) {
       <div class="repo-meta">${meta(p, l)}</div>
       ${actions ? `<div class="project-actions">${actions}</div>` : ""}
     </header>
+    ${p.resultados?.length ? `<section class="project-block"><h2>${t.results}</h2>${results(p, l)}</section>` : ""}
     ${story ? `<div class="project-story">${story}</div>` : ""}
     ${rest.trim()}
     ${!story && !p.readme && !p.imagens ? `<p class="repo-pending">${t.pending}</p>` : ""}`;
@@ -404,7 +430,7 @@ async function main() {
 
   for (const l of ["pt", "en"]) {
     const t = T[l];
-    pages.set(`projetos/${t.file}`, layout({ config, l, path: "projetos", title: t.projects, description: t.intro, script, body: `    <header class="project-head"><h1>${t.projects}</h1><p class="project-lead">${t.intro}</p></header>
+    pages.set(`projetos/${t.file}`, layout({ config, l, path: "projetos", title: t.projects, description: t.intro, script, body: `    <header class="project-head"><h1>${t.projects}</h1><p class="project-lead">${t.intro} ${t.credit}</p></header>
     <div data-repo-sections>${sectionRows(sections, l)}</div>
     <h2 class="repo-heading">${t.allTitle}</h2>
     ${listing({ items: projects, sections, active: null, l })}` }));
@@ -442,7 +468,7 @@ async function main() {
     const html = await readFile(join(ROOT, file), "utf8");
     const eol = html.includes("\r\n") ? "\r\n" : "\n";
     const blocks = {
-      projetos: `${sectionRows(sections, l)}\n<p class="project-sections-all"><a href="${href("projetos", l)}">${T[l].seeAll} →</a></p>`,
+      projetos: `${projects.filter((p) => p.destaque && p.capa).map((p) => `${feature(p, l)}\n`).join("")}${sectionRows(sections, l)}\n<p class="project-sections-all"><a href="${href("projetos", l)}">${T[l].seeAll} →</a></p>`,
       tecnologias: tech.html(l),
     };
     let next = html;

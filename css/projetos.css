@@ -209,6 +209,111 @@
   list-style: none;
 }
 
+/* Projeto em destaque na home */
+.project-feature {
+  position: relative;
+  display: grid;
+  overflow: hidden;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr);
+  margin-bottom: 40px;
+  border: 1px solid var(--line);
+  background: #fff;
+}
+
+.project-feature-info {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 14px;
+  padding: clamp(24px, 3vw, 40px);
+}
+
+.project-feature h3 {
+  font-size: clamp(1.6rem, 2.6vw, 2.2rem);
+  letter-spacing: -0.04em;
+  line-height: 1.1;
+}
+
+.project-feature h3 a::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+}
+
+.project-feature-info > p:not(.project-badges) {
+  color: var(--muted);
+}
+
+.project-feature-link {
+  margin-top: auto;
+  padding-top: 6px;
+  color: var(--copper);
+  font-size: 0.92rem;
+  font-weight: 600;
+}
+
+.project-feature-shot {
+  position: relative;
+  min-height: 330px;
+  border-left: 1px solid var(--line);
+}
+
+.project-feature-shot img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top;
+}
+
+.repo-badge.repo-badge-featured {
+  border-color: var(--copper);
+  background: var(--copper);
+  color: #fff;
+}
+
+.project-badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.project-results {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px 36px;
+}
+
+.project-results dt {
+  color: var(--copper);
+  font-family: var(--font-title);
+  font-size: 1.9rem;
+  font-weight: 500;
+  letter-spacing: -0.04em;
+  line-height: 1.1;
+}
+
+.project-results dd {
+  max-width: 24ch;
+  margin-top: 4px;
+  color: var(--muted);
+  font-size: 0.88rem;
+}
+
+@media (max-width: 760px) {
+  .project-feature {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .project-feature-shot {
+    min-height: 210px;
+    border-top: 1px solid var(--line);
+    border-left: 0;
+  }
+}
+
 /* Logo do projeto, na lista e na página */
 .repo-logo {
   display: grid;
