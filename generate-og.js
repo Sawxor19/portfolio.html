@@ -16,7 +16,7 @@ try {
   await page.setViewport({ width: 1200, height: 630 });
   
   const filePath = path.join(__dirname, 'og.html');
-  for (const [query, output] of [['', 'og-image-v6.png'], ['?lang=en', 'og-image-v6-en.png']]) {
+  for (const [query, output] of [['', 'og-image-v7.jpg'], ['?lang=en', 'og-image-v7-en.jpg']]) {
   await page.goto(pathToFileURL(filePath).href + query, { waitUntil: 'networkidle0' });
   await page.evaluate(async () => {
     await document.fonts.ready;
@@ -31,7 +31,7 @@ try {
   });
   
   await page.screenshot({
-    path: path.join(__dirname, output),
+    path: path.join(__dirname, output), type: 'jpeg', quality: 90,
     clip: { x: 0, y: 0, width: 1200, height: 630 }
   });
   

@@ -212,7 +212,7 @@ ${notFound ? `  <meta name="robots" content="noindex">
 `}  <meta property="og:type" content="website">
   <meta property="og:title" content="${esc(title)}">
   <meta property="og:description" content="${esc(description)}">
-  <meta property="og:image" content="${config.site}/og-image-v6${l === "en" ? "-en" : ""}.png">
+  <meta property="og:image" content="${config.site}/og-image-v7${l === "en" ? "-en" : ""}.jpg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="${FONT}" rel="stylesheet">
