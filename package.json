@@ -1,8 +1,16 @@
 {
+  "private": true,
   "scripts": {
-    "generate:og": "node generate-og.js"
+    "build": "node scripts/build-projetos.mjs",
+    "build:offline": "node scripts/build-projetos.mjs --offline",
+    "generate:og": "node generate-og.js",
+    "build:curriculo": "node scripts/build-curriculo.mjs"
   },
   "dependencies": {
     "puppeteer": "^25.3.0"
+  },
+  "devDependencies": {
+    "marked": "^18.4.5",
+    "sanitize-html": "^2.19.0"
   }
 }

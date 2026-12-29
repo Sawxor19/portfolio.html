@@ -2,299 +2,33 @@
 <html lang="pt-BR">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=1200, height=630">
   <title>Open Graph Preview | hictorvugo.com.br</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,700;1,700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Inter+Tight:wght@500&display=swap" rel="stylesheet">
   <style>
-    :root {
-      --bg: #f8efe2;
-      --ink: #402d26;
-      --text: #402d26;
-      --text-secondary: #705246;
-      --text-muted: #98796b;
-      --accent: #b75a32;
-      --accent-dark: #823b24;
-      --accent-soft: #f4d7ad;
-      --accent-warm: #d99b43;
-      --border: rgba(130, 59, 36, 0.14);
-      --shadow-lg: 0 32px 80px rgba(91, 50, 30, 0.2);
-      --font-body: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-      --font-display: "Playfair Display", Georgia, serif;
-    }
-
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-    }
-
-    html,
-    body {
-      width: 1200px;
-      height: 630px;
-      overflow: hidden;
-    }
-
-    body {
-      position: relative;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      font-family: var(--font-body);
-      color: var(--text);
-      background:
-        radial-gradient(520px circle at 88% 18%, rgba(217, 155, 67, 0.24), transparent 70%),
-        linear-gradient(90deg, rgba(130, 59, 36, 0.045) 1px, transparent 1px),
-        linear-gradient(180deg, rgba(130, 59, 36, 0.045) 1px, transparent 1px),
-        var(--bg);
-      background-size: auto, 72px 72px, 72px 72px, auto;
-    }
-
-    .og-frame {
-      position: relative;
-      display: grid;
-      grid-template-columns: 1fr 378px;
-      align-items: center;
-      gap: 48px;
-      width: 1120px;
-      height: 550px;
-      overflow: hidden;
-      padding: 38px 36px 38px 52px;
-      border: 1px solid rgba(130, 59, 36, 0.14);
-      border-radius: 38px;
-      background:
-        radial-gradient(520px circle at 24% -10%, rgba(217, 155, 67, 0.18), transparent 66%),
-        linear-gradient(110deg, #fffaf3 0 66%, #f1d7aa 66% 100%);
-      box-shadow: 0 34px 90px rgba(91, 50, 30, 0.16);
-    }
-
-    .og-frame::before {
-      content: "";
-      position: absolute;
-      inset: 0;
-      pointer-events: none;
-      background:
-        linear-gradient(90deg, rgba(130, 59, 36, 0.035) 1px, transparent 1px),
-        linear-gradient(180deg, rgba(130, 59, 36, 0.035) 1px, transparent 1px);
-      background-size: 64px 64px;
-      mask-image: linear-gradient(90deg, black, transparent 68%);
-    }
-
-    .og-frame > * {
-      position: relative;
-      z-index: 1;
-    }
-
-    .brand-row {
-      display: flex;
-      align-items: center;
-      gap: 14px;
-      margin-bottom: 28px;
-    }
-
-    .brand-mark {
-      width: 52px;
-      height: 52px;
-      padding: 4px;
-      border-radius: 15px;
-      background: rgba(255, 255, 255, 0.88);
-      box-shadow: 0 16px 34px rgba(0, 0, 0, 0.18);
-    }
-
-    .brand-copy {
-      display: grid;
-      gap: 2px;
-    }
-
-    .brand-name {
-      color: var(--ink);
-      font-size: 17px;
-      font-weight: 800;
-      line-height: 1.1;
-    }
-
-    .brand-url {
-      font-size: 13px;
-      font-weight: 600;
-      color: var(--text-muted);
-    }
-
-    .label {
-      display: block;
-      margin-bottom: 14px;
-      color: var(--accent);
-      font-size: 12px;
-      font-weight: 800;
-      letter-spacing: 0.2em;
-      line-height: 1;
-      text-transform: uppercase;
-    }
-
-    .title {
-      max-width: 620px;
-      color: var(--ink);
-      font-size: 62px;
-      font-weight: 800;
-      letter-spacing: -0.035em;
-      line-height: 0.96;
-    }
-
-    .title em {
-      color: var(--accent);
-      font-family: var(--font-display);
-      font-style: italic;
-      font-weight: 700;
-    }
-
-    .description {
-      max-width: 570px;
-      margin-top: 20px;
-      color: var(--text-secondary);
-      font-size: 19px;
-      line-height: 1.45;
-    }
-
-    .note {
-      margin-top: 8px;
-      color: var(--accent);
-      font-size: 17px;
-      font-weight: 700;
-      line-height: 1.35;
-    }
-
-    .tags {
-      display: grid;
-      grid-template-columns: repeat(4, max-content);
-      gap: 8px;
-      max-width: 640px;
-      margin-top: 22px;
-    }
-
-    .tag {
-      display: inline-flex;
-      align-items: center;
-      min-height: 32px;
-      padding: 7px 12px;
-      border: 1px solid rgba(183, 90, 50, 0.16);
-      border-radius: 999px;
-      color: var(--accent-dark);
-      background: rgba(255, 255, 255, 0.72);
-      font-size: 12px;
-      font-weight: 700;
-      box-shadow: 0 8px 18px rgba(91, 50, 30, 0.055);
-    }
-
-    .media {
-      position: relative;
-      width: 380px;
-      min-height: 470px;
-    }
-
-    .photo-wrap {
-      position: absolute;
-      top: 2px;
-      right: 20px;
-      width: 318px;
-      height: 420px;
-      overflow: hidden;
-      border: 8px solid rgba(255, 250, 243, 0.9);
-      border-radius: 160px 160px 28px 28px;
-      box-shadow: var(--shadow-lg);
-      transform: rotate(1.5deg);
-    }
-
-    .photo-wrap img {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      object-position: center 36%;
-      transform: scale(1.03);
-    }
-
-    .badge {
-      position: absolute;
-      right: 0;
-      bottom: 12px;
-      width: 154px;
-      padding: 15px 18px;
-      border: 1px solid rgba(130, 59, 36, 0.12);
-      border-radius: 18px;
-      background: rgba(255, 250, 243, 0.94);
-      box-shadow: var(--shadow-lg);
-      text-align: center;
-    }
-
-    .badge-number {
-      display: block;
-      color: var(--accent-dark);
-      font-size: 36px;
-      font-weight: 800;
-      line-height: 1;
-    }
-
-    .badge-text {
-      display: block;
-      margin-top: 6px;
-      color: #6f5144;
-      font-size: 13px;
-      font-weight: 700;
-      line-height: 1.28;
-    }
-
-    .accent-line {
-      position: absolute;
-      right: 278px;
-      bottom: 0;
-      width: 88px;
-      height: 5px;
-      border-radius: 999px;
-      background: linear-gradient(135deg, var(--accent), var(--accent-warm));
-    }
+    * { box-sizing: border-box; margin: 0; }
+    body { position: relative; width: 1200px; height: 630px; overflow: hidden; background: radial-gradient(520px circle at 82% 48%, rgba(169, 79, 39, 0.62), transparent 72%), #1b2023; color: #fff; font-family: "Inter", sans-serif; }
+    .copy { position: absolute; inset: 64px auto 64px 72px; width: 660px; display: flex; flex-direction: column; }
+    .name { display: flex; align-items: center; gap: 18px; font-size: 27px; font-weight: 500; }
+    .name img { width: 54px; }
+    h1 { margin-top: auto; font: 500 94px/0.98 "Inter Tight", "Inter", sans-serif; letter-spacing: -0.05em; }
+    .areas { margin-top: 26px; color: #e59a6c; font-size: 32px; }
+    .url { margin-top: auto; color: rgba(255, 255, 255, 0.72); font-size: 25px; }
+    .photo { position: absolute; right: 18px; bottom: 0; height: 590px; -webkit-mask-image: linear-gradient(90deg, transparent, #000 14%, #000 86%, transparent); }
   </style>
 </head>
 <body>
-  <main class="og-frame" aria-label="Prévia do portfólio de Victor Hugo Sanches">
-    <section>
-      <div class="brand-row">
-        <img class="brand-mark" src="assets/brand/vhs-logo-mark.png" alt="">
-        <div class="brand-copy">
-          <strong class="brand-name">Victor Hugo Sanches</strong>
-          <span class="brand-url">hictorvugo.com.br</span>
-        </div>
-      </div>
-
-      <span class="label">Software Engineering Fullstack</span>
-      <h1 class="title">Desenvolvedor<br><em>Full-Stack</em></h1>
-      <p class="description">Estudante de Ciência de Dados com experiência prática construindo sistemas reais.</p>
-      <p class="note">Foco em dados, automação e eficiência.</p>
-
-      <div class="tags" aria-label="Tecnologias">
-        <span class="tag">JavaScript</span>
-        <span class="tag">TypeScript</span>
-        <span class="tag">React</span>
-        <span class="tag">Next.js</span>
-        <span class="tag">Node.js</span>
-        <span class="tag">Express</span>
-        <span class="tag">PostgreSQL</span>
-        <span class="tag">SQLite</span>
-      </div>
-    </section>
-
-    <aside class="media" aria-label="Foto e destaques">
-      <div class="photo-wrap">
-        <img src="assets/brand/victor-profile.jpg" alt="Victor Hugo Sanches">
-      </div>
-
-      <div class="badge">
-        <span class="badge-number">2+</span>
-        <span class="badge-text">Anos de<br>Experiência</span>
-      </div>
-
-    </aside>
-
-    <div class="accent-line" aria-hidden="true"></div>
-  </main>
+  <img class="photo" src="assets/brand/victor-recorte.webp" alt="">
+  <div class="copy">
+    <div class="name"><img src="assets/brand/favicon.svg" alt="">Victor Hugo Sanches</div>
+    <h1 id="title">Desenvolvedor Full-Stack</h1>
+    <p class="areas" id="areas">Dados, Automação e IA</p>
+    <p class="url">hictorvugo.com.br</p>
+  </div>
+  <script>
+    if (new URLSearchParams(location.search).get("lang") === "en") {
+      document.getElementById("title").textContent = "Full-Stack Developer";
+      document.getElementById("areas").textContent = "Data, Automation, and AI";
+    }
+  </script>
 </body>
 </html>

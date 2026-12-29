@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<!-- Gerado por npm run build. Edite projetos.config.json, não este arquivo. -->
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Unidade Popular Vote Analysis (Baixada Santista) | Victor Hugo Sanches</title>
+  <meta name="description" content="Dashboard for exploring votes by office, candidate, and municipality in Baixada Santista.">
+  <link rel="canonical" href="https://hictorvugo.com.br/projetos/analise-de-dados/votacao-unidade-popular/index-en.html">
+  <link rel="alternate" hreflang="pt-BR" href="https://hictorvugo.com.br/projetos/analise-de-dados/votacao-unidade-popular/">
+  <link rel="alternate" hreflang="en" href="https://hictorvugo.com.br/projetos/analise-de-dados/votacao-unidade-popular/index-en.html">
+  <meta property="og:url" content="https://hictorvugo.com.br/projetos/analise-de-dados/votacao-unidade-popular/index-en.html">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Unidade Popular Vote Analysis (Baixada Santista)">
+  <meta property="og:description" content="Dashboard for exploring votes by office, candidate, and municipality in Baixada Santista.">
+  <meta property="og:image" content="https://hictorvugo.com.br/og-image-v6-en.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Inter+Tight:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/svg+xml" href="/assets/brand/favicon.svg">
+  <link rel="apple-touch-icon" href="/assets/brand/apple-touch-icon.png">
+  <link rel="stylesheet" href="/css/project-detail.css?v=20261229x">
+  <link rel="stylesheet" href="/css/shell.css?v=20261229x">
+  <link rel="stylesheet" href="/css/home.css?v=20261229x">
+  <link rel="stylesheet" href="/css/projetos.css?v=20261229x">
+</head>
+<body class="projects-page">
+  <nav class="bottom-nav" aria-label="Main navigation">
+    <div class="nav-inner">
+      <a class="nav-brand" href="/index-en.html">
+        <img class="nav-logo" src="/assets/brand/victor-avatar.jpg" alt="" width="160" height="160">
+        <span>Victor Hugo Sanches</span>
+      </a>
+      <div class="nav-links">
+        <a href="/index-en.html#home">Home</a>
+        <a href="/index-en.html#about">About</a>
+        <a href="/index-en.html#education">Education</a>
+        <a href="/index-en.html#projects" class="active">Projects</a>
+        <a href="/index-en.html#skills">Skills</a>
+        <a href="/index-en.html#contact">Contact</a>
+      </div>
+      <a class="nav-cta" href="/projetos/analise-de-dados/votacao-unidade-popular/" hreflang="pt-BR">PT</a>
+      <a class="nav-cta nav-cta-primary" href="/index-en.html#contact">LET'S TALK</a>
+    </div>
+  </nav>
+  <main class="projects-main">
+    <nav class="repo-breadcrumb" aria-label="Breadcrumb"><a href="/projetos/index-en.html">Projects</a> / <a href="/projetos/analise-de-dados/index-en.html">Data Analysis Projects</a></nav>
+    <header class="project-head project-head-logo">
+      <span class="repo-logo repo-logo-fill"><img src="/assets/logos/unidade-popular.webp" alt="Unidade Popular logo" decoding="async"></span>
+      <h1>Unidade Popular Vote Analysis (Baixada Santista)</h1>
+      <p class="project-badges"><span class="repo-badge">Public</span></p>
+      <p class="project-lead">Dashboard for exploring votes by office, candidate, and municipality in Baixada Santista.</p>
+      <div class="repo-meta"><span class="repo-lang"><i style="background:#f1e05a"></i>JavaScript</span><span>Updated <time datetime="2026-10-06T03:52:24Z">Oct 6, 2026</time></span></div>
+      <div class="project-actions"><a class="btn btn-primary" href="https://sawxor19.github.io/UP-BAIXADA-SANTISTA/" target="_blank" rel="noreferrer">Open demo ↗</a><a class="btn btn-line" href="https://github.com/Sawxor19/UP-BAIXADA-SANTISTA" target="_blank" rel="noreferrer">View code ↗</a></div>
+    </header>
+    <div class="project-story"><section class="project-block"><h2>Problem</h2><p>A local party coordinator asked for a concrete analysis of the vote in Baixada Santista.</p></section><section class="project-block"><h2>Solution</h2><p>Synchronized map, ranking, and filters, with CSV export and a link to share the current view.</p></section><section class="project-block"><h2>My role</h2><p>I developed the project on my own, with AI assistance.</p></section><section class="project-block"><h2>Technologies</h2><ul class="repo-tags"><li>React</li><li>Vite</li><li>Tailwind CSS</li><li>Recharts</li><li>D3 Geo</li><li>Vitest</li><li>Playwright</li><li>GitHub Actions</li></ul></section></div>
+    <section class="project-block repo-readme"><h2>README</h2><p class="repo-readme-note">This README is shown in its original language, Portuguese.</p><div class="repo-readme-body" lang="pt-BR"><h3>Mapa eleitoral da UP · Baixada Santista</h3>
+<p>Dashboard em React e Vite para explorar votos por cargo, candidatura e município, com navegação por seções, mapa IBGE, ranking interativo e concentração regional.</p>
+<h4>Executar localmente</h4>
+<p>Instale o Node.js 24 LTS e execute na pasta do projeto:</p>
+<pre><code>npm install
+npm run dev
+</code></pre>
+<p>Abra o endereço informado pelo Vite, normalmente <code>http://localhost:5173</code>. No PowerShell, use <code>npm.cmd</code> se a execução de <code>npm.ps1</code> estiver bloqueada.</p>
+<h4>Explorar os dados</h4>
+<ul>
+<li>Selecione um município no mapa, no ranking ou no seletor. As três seleções ficam sincronizadas.</li>
+<li>Combine os filtros de cargo, candidatura e município. “Resultados detalhados” aparece apenas com algum filtro ativo e desaparece ao limpar todos.</li>
+<li>Amplie o mapa e ordene as candidaturas por votação ou nome. No celular, deslize o mapa ampliado horizontalmente para explorar os municípios. Clicar em uma barra filtra a candidatura.</li>
+<li>“Exportar dados” baixa somente os registros do recorte atual, em CSV UTF-8 com BOM, separador <code>;</code> e decimal com vírgula.</li>
+<li>“Copiar link” compartilha o recorte atual. Cargo, candidatura e município são preservados nos parâmetros da URL.</li>
+</ul>
+<p>Dados: <code>src/data/up-baixada-2026-all.csv</code>. Substitua o arquivo mantendo as colunas. Os limites dos nove municípios são carregados da API de Malhas do IBGE no navegador, com conexão à internet. Os votos acumulados somam candidaturas de cargos diferentes; os percentuais descrevem sua distribuição regional.</p>
+<h4>Verificar e gerar a versão estática</h4>
+<pre><code>npm test
+npx playwright install chromium
+npm run test:e2e
+npm run build
+npm run preview
+</code></pre>
+<p>O build gera a pasta <code>dist/</code>. A configuração <code>base: './'</code> permite servir seus arquivos tanto na raiz de um domínio quanto no caminho de um repositório, como <code>/up-baixada/</code>.</p>
+<h4>Publicar no GitHub Pages</h4>
+<ol>
+<li>Crie um repositório no GitHub e envie o projeto para a branch <code>main</code>, incluindo <code>package-lock.json</code> e <code>.github/workflows/pages.yml</code>. A <code>.gitignore</code> exclui dependências, builds, resultados de testes e arquivos de ambiente.</li>
+<li>No repositório, abra <strong>Settings → Pages → Build and deployment</strong> e escolha <strong>GitHub Actions</strong> em <strong>Source</strong>.</li>
+<li>Envie um novo commit para <code>main</code>, ou execute <strong>Publicar no GitHub Pages</strong> pela aba <strong>Actions</strong>.</li>
+<li>O workflow instala as dependências, executa os testes de cálculos, gera o build e publica <code>dist/</code>. O endereço aparece em <strong>Settings → Pages</strong> e no ambiente <code>github-pages</code>.</li>
+</ol>
+<p>Para usar outra branch, ajuste <code>on.push.branches</code> no workflow. O dashboard é estático e não depende de backend nem de autenticação do Sites.</p>
+</div></section>
+    
+  </main>
+  <footer>
+    <p>© 2025–2027 Victor Hugo Sanches. All rights reserved.</p>
+  </footer>
+  <script src="/scripts/portfolio.js?v=20261229x" defer></script>
+</body>
+</html>

@@ -7,25 +7,67 @@ Portfólio estático bilíngue de Victor Hugo Sanches, publicado em
 
 - `index.html`: página principal em português.
 - `index-en.html`: página principal em inglês.
-- `projetos/`: páginas detalhadas dos projetos.
+- `projetos.config.json`: seções e projetos. É o único arquivo a editar.
+- `projetos/`: páginas geradas pelo build (não edite à mão).
+- `scripts/build-projetos.mjs`: busca os dados do GitHub e gera as páginas.
+- `scripts/projetos.js`: busca, filtros e ordenação das listas.
+- `dados/github.json`: última cópia dos dados do GitHub, usada se a API falhar.
 - `assets/`: imagens, identidade visual e currículo.
 - `scripts/portfolio.js`: interações, galerias e diálogos compartilhados.
-- `styles.css`: ponto de entrada dos estilos.
-- `css/foundation.css`: variáveis, reset e componentes estruturais.
-- `css/portfolio.css`: home, galeria, navegação, animações e responsividade.
-- `css/project-detail.css`: páginas internas, carrossel de telas e lightbox.
+- `css/shell.css`: identidade compartilhada (cores, tipografia, navegação).
+- `css/projetos.css`: seções, listas e páginas de projeto.
+- `css/home.css`: páginas principais, carregado depois de `shell.css`.
+- `styles.css`: ponto de entrada dos estilos das páginas de projeto.
+- `css/foundation.css` e `css/portfolio.css`: base das páginas de projeto.
+- `css/project-detail.css`: carrossel de telas e lightbox.
+- `css/detail-premium.css`: acabamento visual das páginas de projeto.
 
 Os imports de `styles.css` devem permanecer na ordem atual, pois cada camada
 refina a anterior pela cascata.
 
 ## Desenvolvimento
 
-O site não exige compilação. Abra `index.html` diretamente ou sirva a pasta com
-um servidor HTTP local:
+Sirva a pasta com um servidor HTTP local:
 
 ```powershell
 python -m http.server 8000
 ```
+
+## Projetos
+
+```powershell
+npm ci
+npm run build          # busca o GitHub e gera as páginas
+npm run build:offline  # usa só os dados salvos
+```
+
+Para adicionar um projeto, inclua um item em `projetos` no
+`projetos.config.json`, rode `npm run build` e publique os arquivos gerados:
+
+```json
+{
+  "slug": "meu-projeto",
+  "secoes": ["sistemas"],
+  "repo": "nome-do-repositorio",
+  "nome": { "pt": "Meu projeto", "en": "My project" },
+  "descricao": { "pt": "O que ele faz.", "en": "What it does." },
+  "tecnologias": ["React"]
+}
+```
+
+- Obrigatórios: `slug`, `secoes`, `nome` e `repo` (ou `"privado": true`).
+- Opcionais: `descricao`, `linguagem`, `demo` (`false` esconde o link), `status`
+  (`ativo`, `desativado`, `desenvolvimento`), `problema`, `solucao`, `papel`,
+  `tecnologiasDetalhe`, `entregas`, `destaques`, `arquitetura`, `imagens` e
+  `enderecosAntigos` (gera redirecionamento).
+- `logo`: `{ "arquivo", "alt", "preencher" }`. Sem ele, aparece o logo da primeira seção. `"preencher": true` ocupa o quadro inteiro.
+- O que estiver na configuração vale mais que o dado do GitHub.
+- A primeira seção da lista define o endereço do projeto.
+- Projeto privado só aparece se for incluído aqui, e nunca recebe link de código.
+- `"oculto": true` tira o projeto do site e mantém os textos salvos no arquivo. Para voltar, apague a linha e rode o build.
+- Repositórios em `ignorar` não aparecem nem geram aviso.
+
+## Imagem de compartilhamento
 
 Para gerar novamente a imagem de compartilhamento social:
 
@@ -39,3 +81,16 @@ npm run generate:og
 - [Email](mailto:sawxor@icloud.com)
 - [LinkedIn](https://www.linkedin.com/in/victor-hugo-sanches-4a6716290/)
 - [GitHub](https://github.com/Sawxor19)
+
+## Currículos e imagem de prévia
+
+- `npm run build:curriculo` gera os dois PDFs. Os textos ficam em `scripts/build-curriculo.mjs`.
+- `npm run generate:og` gera as imagens de prévia do link a partir de `og.html`.
+
+## Como adicionar uma tecnologia
+
+1. Salve o ícone, de uma cor só, em `assets/tecnologias/nome.svg`.
+2. Inclua `{ "nome": "Nome", "icone": "nome" }` no grupo certo de `tecnologias.config.json`.
+3. Rode `npm run build`.
+
+Ícones: Simple Icons (CC0), Devicon (MIT) e símbolos genéricos próprios. As marcas pertencem aos respectivos donos.

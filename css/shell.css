@@ -1,0 +1,221 @@
+/*
+ * Identidade compartilhada: tokens, navegação e rodapé.
+ * Usada pela home (com home.css) e pelas páginas de projeto (via styles.css).
+ */
+:root {
+  --ink: #101315;
+  --graphite: #1b2023;
+  --paper: #f4f2ee;
+  --line: rgba(16, 19, 21, 0.13);
+  --line-dark: rgba(255, 255, 255, 0.16);
+  --muted: #5f6163;
+  --copper: #a94f27;
+  --copper-dark: #873c1b;
+  --copper-light: #e59a6c;
+  --font-title: "Inter Tight", "Inter", sans-serif;
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --page: min(1240px, 100% - 96px);
+  --nav-h: 76px;
+
+  /* Tokens herdados pelas páginas de projeto */
+  --bg: #ffffff;
+  --bg-white: #ffffff;
+  --bg-alt: var(--paper);
+  --text: var(--ink);
+  --text-secondary: var(--muted);
+  --text-muted: #6d6f71;
+  --accent: var(--copper);
+  --accent-dark: var(--copper-dark);
+  --accent-soft: var(--paper);
+  --accent-warm: var(--copper);
+  --border: var(--line);
+  --border-light: var(--line);
+  --radius: 0px;
+  --radius-sm: 0px;
+  --radius-full: 0px;
+  --shadow: none;
+  --shadow-lg: none;
+  --font-body: "Inter", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-display: var(--font-title);
+}
+
+::selection {
+  background: var(--copper);
+  color: #fff;
+}
+
+:is(a, button, [tabindex]):focus-visible {
+  outline: 2px solid var(--copper);
+  outline-offset: 4px;
+}
+
+/* ===== NAVEGAÇÃO ===== */
+.bottom-nav {
+  position: fixed;
+  inset: 0 0 auto;
+  z-index: 300;
+  padding: 0;
+  border: 0;
+  border-bottom: 1px solid var(--line);
+  border-radius: 0;
+  background: rgba(255, 255, 255, 0.96);
+  box-shadow: none;
+  backdrop-filter: blur(14px);
+}
+
+.bottom-nav .nav-inner {
+  display: flex;
+  width: var(--page);
+  max-width: none;
+  height: var(--nav-h);
+  align-items: center;
+  gap: 24px;
+  margin-inline: auto;
+  padding: 0;
+}
+
+.bottom-nav .nav-brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-right: auto;
+  color: var(--ink);
+  font-family: var(--font-title);
+  font-size: 1.05rem;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  white-space: nowrap;
+}
+
+.bottom-nav .nav-logo {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  box-shadow: none;
+  object-fit: cover;
+}
+
+.bottom-nav .nav-separator {
+  display: none;
+}
+
+.bottom-nav .nav-links {
+  display: flex;
+  flex: 0 1 auto;
+  margin: 0;
+  gap: 24px;
+}
+
+.bottom-nav .nav-links a,
+.bottom-nav .nav-cta:not(.nav-cta-primary) {
+  position: relative;
+  padding: 10px 0;
+  border: 0;
+  border-radius: 0;
+  background: none;
+  color: var(--muted);
+  font-size: 0.84rem;
+  font-weight: 500;
+  white-space: nowrap;
+  transition: color 0.2s ease;
+}
+
+.bottom-nav .nav-links a:hover,
+.bottom-nav .nav-links a.active,
+.bottom-nav .nav-cta:not(.nav-cta-primary):hover {
+  background: none;
+  color: var(--ink);
+}
+
+.bottom-nav .nav-links a::after {
+  content: "";
+  position: absolute;
+  inset: auto 0 4px;
+  height: 1px;
+  border-radius: 0;
+  background: var(--copper);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.35s var(--ease);
+}
+
+.bottom-nav .nav-links a.active::after {
+  transform: scaleX(1);
+}
+
+.bottom-nav .nav-cta-primary {
+  display: inline-flex;
+  min-height: 44px;
+  align-items: center;
+  padding: 0 20px;
+  border: 0;
+  border-radius: 0;
+  background: var(--copper);
+  box-shadow: none;
+  color: #fff;
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0;
+  white-space: nowrap;
+  transition: background 0.25s ease;
+}
+
+.bottom-nav .nav-cta-primary:hover {
+  background: var(--copper-dark);
+  transform: none;
+}
+
+@media (max-width: 1040px) {
+  :root {
+    --page: min(1240px, 100% - 40px);
+    --nav-h: 108px;
+  }
+
+  .bottom-nav .nav-inner {
+    flex-wrap: wrap;
+    align-content: center;
+    gap: 0 18px;
+  }
+
+  .bottom-nav .nav-brand,
+  .bottom-nav .nav-cta-primary {
+    height: 44px;
+    margin-block: 8px 4px;
+  }
+
+  .bottom-nav.project-navbar .nav-brand span {
+    display: inline;
+  }
+
+  .bottom-nav .nav-links {
+    order: 3;
+    width: 100%;
+    overflow-x: auto;
+    scrollbar-width: none;
+  }
+
+  .bottom-nav .nav-links::-webkit-scrollbar {
+    display: none;
+  }
+}
+
+@media (max-width: 480px) {
+  .bottom-nav .nav-brand {
+    gap: 8px;
+    font-size: 0.92rem;
+  }
+
+  .bottom-nav.project-navbar .nav-brand span {
+    display: none;
+  }
+
+  .bottom-nav .nav-logo {
+    width: 38px;
+    height: 38px;
+  }
+
+  .bottom-nav .nav-cta-primary {
+    padding-inline: 13px;
+    font-size: 0.74rem;
+  }
+}

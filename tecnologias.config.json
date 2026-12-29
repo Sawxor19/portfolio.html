@@ -1,0 +1,149 @@
+{
+  "grupos": [
+    {
+      "nome": {"pt": "Sistemas e infraestrutura", "en": "Systems and infrastructure"},
+      "itens": [
+        {"nome": "Windows", "icone": "windows"},
+        {"nome": "Linux", "icone": "linux"},
+        {"nome": "Ubuntu Server", "icone": "ubuntu"},
+        {"nome": "Oracle Cloud", "icone": "oracle"},
+        {"nome": "Docker", "icone": "docker"},
+        {"nome": "Nginx", "icone": "nginx"}
+      ]
+    },
+    {
+      "nome": {"pt": "Linguagens", "en": "Languages"},
+      "itens": [
+        {"nome": "Python", "icone": "python"},
+        {"nome": "JavaScript", "icone": "javascript"},
+        {"nome": "TypeScript", "icone": "typescript"},
+        {"nome": "SQL", "icone": "sql"},
+        {"nome": "HTML", "icone": "html5"},
+        {"nome": "CSS", "icone": "css"},
+        {"nome": "Markdown", "icone": "markdown"}
+      ]
+    },
+    {
+      "nome": {"pt": "Front-end", "en": "Front-end"},
+      "itens": [
+        {"nome": "React", "icone": "react"},
+        {"nome": "Next.js", "icone": "nextdotjs"},
+        {"nome": "Vite", "icone": "vite"},
+        {"nome": "React Router", "icone": "reactrouter"},
+        {"nome": "Tailwind CSS", "icone": "tailwindcss"},
+        {"nome": "shadcn/ui", "icone": "shadcnui"},
+        {"nome": "Framer Motion", "icone": "framer"},
+        {"nome": "Tkinter", "icone": "tkinter"}
+      ]
+    },
+    {
+      "nome": {"pt": "Back-end e bancos de dados", "en": "Back-end and databases"},
+      "itens": [
+        {"nome": "Node.js", "icone": "nodedotjs"},
+        {"nome": "Express", "icone": "express"},
+        {"nome": "NestJS", "icone": "nestjs"},
+        {"nome": {"pt": "APIs REST", "en": "REST APIs"}, "icone": "rest"},
+        {"nome": "PostgreSQL", "icone": "postgresql"},
+        {"nome": "SQLite", "icone": "sqlite"},
+        {"nome": "Supabase", "icone": "supabase"},
+        {"nome": "Zod", "icone": "zod"},
+        {"nome": "PDFKit", "icone": "pdfkit"}
+      ]
+    },
+    {
+      "nome": {"pt": "Dados e visualização", "en": "Data and visualization"},
+      "itens": [
+        {"nome": "Pandas", "icone": "pandas"},
+        {"nome": "NumPy", "icone": "numpy"},
+        {"nome": "Matplotlib", "icone": "matplotlib"},
+        {"nome": "scikit-learn", "icone": "scikitlearn"},
+        {"nome": "Jupyter", "icone": "jupyter"},
+        {"nome": "Chart.js", "icone": "chartdotjs"},
+        {"nome": "D3", "icone": "d3"},
+        {"nome": "Recharts", "icone": "recharts"},
+        {"nome": "Nivo", "icone": "nivo"}
+      ]
+    },
+    {
+      "nome": {"pt": "Inteligência artificial", "en": "Artificial intelligence"},
+      "itens": [
+        {"nome": "Claude", "icone": "claude"},
+        {"nome": "ChatGPT / Codex", "icone": "openai"},
+        {"nome": "DeepSeek", "icone": "deepseek"},
+        {"nome": "Kimi", "icone": "kimi"}
+      ]
+    },
+    {
+      "nome": {"pt": "APIs e serviços digitais", "en": "APIs and digital services"},
+      "itens": [
+        {"nome": "Google Maps", "icone": "googlemaps"},
+        {"nome": "Stripe", "icone": "stripe"},
+        {"nome": "Twilio", "icone": "twilio"},
+        {"nome": "WhatsApp", "icone": "whatsapp"},
+        {"nome": "Resend", "icone": "resend"},
+        {"nome": "Brave Search", "icone": "brave"},
+        {"nome": "IBGE", "icone": "ibge"},
+        {"nome": "Banco Central", "icone": "bancocentral"},
+        {"nome": "ViaCEP", "icone": "viacep"},
+        {"nome": "Webhooks", "icone": "webhooks"}
+      ]
+    },
+    {
+      "nome": {"pt": "Segurança", "en": "Security"},
+      "itens": [
+        {"nome": "JWT", "icone": "jsonwebtokens"},
+        {"nome": "RBAC", "icone": "rbac"},
+        {"nome": "Row Level Security", "icone": "rls"},
+        {"nome": "scrypt", "icone": "scrypt"},
+        {"nome": "HMAC", "icone": "hmac"},
+        {"nome": {"pt": "Código por SMS", "en": "SMS codes"}, "icone": "otp"},
+        {"nome": "CAPTCHA", "icone": "captcha"},
+        {"nome": "Rate limiting", "icone": "ratelimit"},
+        {"nome": "CORS", "icone": "cors"},
+        {"nome": "Helmet", "icone": "helmet"}
+      ]
+    },
+    {
+      "nome": {"pt": "Testes e qualidade", "en": "Testing and quality"},
+      "itens": [
+        {"nome": "Playwright", "icone": "playwright"},
+        {"nome": "Puppeteer", "icone": "puppeteer"},
+        {"nome": "Jest", "icone": "jest"},
+        {"nome": "Vitest", "icone": "vitest"},
+        {"nome": "ESLint", "icone": "eslint"},
+        {"nome": "Prettier", "icone": "prettier"}
+      ]
+    },
+    {
+      "nome": {"pt": "CI/CD", "en": "CI/CD"},
+      "itens": [
+        {"nome": "GitHub Actions", "icone": "githubactions"},
+        {"nome": "Vercel", "icone": "vercel"},
+        {"nome": "GitHub Pages", "icone": "github"},
+        {"nome": "Docker Compose", "icone": "docker"},
+        {"nome": {"pt": "Testes no pipeline", "en": "Pipeline tests"}, "icone": "pipeline"}
+      ]
+    },
+    {
+      "nome": {"pt": "Observabilidade e monitoramento", "en": "Observability and monitoring"},
+      "itens": [
+        {"nome": "Health checks", "icone": "health"},
+        {"nome": {"pt": "Logs da aplicação", "en": "Application logs"}, "icone": "logs"},
+        {"nome": {"pt": "Logs de auditoria", "en": "Audit logs"}, "icone": "auditoria"},
+        {"nome": {"pt": "Logs de containers", "en": "Container logs"}, "icone": "containers"},
+        {"nome": {"pt": "Métricas", "en": "Metrics"}, "icone": "metricas"}
+      ]
+    },
+    {
+      "nome": {"pt": "Softwares e ferramentas", "en": "Software and tools"},
+      "itens": [
+        {"nome": "VS Code", "icone": "vscode"},
+        {"nome": "Git", "icone": "git"},
+        {"nome": "GitHub", "icone": "github"},
+        {"nome": "npm", "icone": "npm"},
+        {"nome": "Excel", "icone": "excel"},
+        {"nome": "Word", "icone": "word"}
+      ]
+    }
+  ]
+}

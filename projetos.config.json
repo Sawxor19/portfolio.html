@@ -1,0 +1,1784 @@
+{
+  "usuarioGithub": "Sawxor19",
+  "site": "https://hictorvugo.com.br",
+  "ignorar": [
+    "portfolio.html",
+    "skills-introduction-to-github"
+  ],
+  "secoes": [
+    {
+      "slug": "mosquiteira",
+      "nome": {
+        "pt": "Mosquiteira.com",
+        "en": "Mosquiteira.com"
+      },
+      "descricao": {
+        "pt": "Site, orçamentos e sistema de gestão da Mosquiteira.com.",
+        "en": "Website, quoting tools, and management system for Mosquiteira.com."
+      },
+      "logo": "assets/automacao-orcamentos/03-logo-mosquiteira.png",
+      "logoAlt": {
+        "pt": "Logo da Mosquiteira.com",
+        "en": "Mosquiteira.com logo"
+      }
+    },
+    {
+      "slug": "analise-de-dados",
+      "nome": {
+        "pt": "Projetos de Análise de Dados",
+        "en": "Data Analysis Projects"
+      },
+      "descricao": {
+        "pt": "Análises e painéis construídos com dados públicos.",
+        "en": "Analyses and dashboards built with public data."
+      },
+      "logo": "assets/secoes/dados.svg",
+      "logoAlt": {
+        "pt": "",
+        "en": ""
+      }
+    },
+    {
+      "slug": "trabalhos-academicos",
+      "nome": {
+        "pt": "Trabalhos acadêmicos",
+        "en": "Academic work"
+      },
+      "descricao": {
+        "pt": "Trabalhos educativos sobre temas históricos, sociais e científicos.",
+        "en": "Educational work on historical, social, and scientific topics."
+      },
+      "logo": "assets/brand/unisanta.jpg",
+      "logoAlt": {
+        "pt": "Logo da Universidade Santa Cecília",
+        "en": "Universidade Santa Cecília logo"
+      }
+    },
+    {
+      "slug": "sistemas",
+      "nome": {
+        "pt": "Sistemas",
+        "en": "Systems"
+      },
+      "descricao": {
+        "pt": "Sistemas web completos, com a situação atual de cada um.",
+        "en": "Full web systems, with the current status of each one."
+      },
+      "logo": "assets/secoes/sistemas.svg",
+      "logoAlt": {
+        "pt": "",
+        "en": ""
+      }
+    },
+    {
+      "slug": "processos-seletivos",
+      "nome": {
+        "pt": "Projetos de teste",
+        "en": "Test projects"
+      },
+      "descricao": {
+        "pt": "Projetos feitos para processos seletivos.",
+        "en": "Projects built for hiring processes."
+      },
+      "logo": "assets/secoes/testes.svg",
+      "logoAlt": {
+        "pt": "",
+        "en": ""
+      }
+    }
+  ],
+  "projetos": [
+    {
+      "slug": "projeto-mosquiteira-python",
+      "secoes": [
+        "mosquiteira"
+      ],
+      "repo": "projeto.mosquiteira",
+      "nome": {
+        "pt": "projeto.mosquiteira",
+        "en": "projeto.mosquiteira"
+      },
+      "descricao": {
+        "pt": "Automação em Python que calcula orçamentos de telas mosquiteiras a partir das medidas e do ambiente.",
+        "en": "Python automation that calculates window screen quotes from measurements and room type."
+      },
+      "tecnologias": [
+        "Python",
+        "Tkinter",
+        "SQLite"
+      ],
+      "problema": {
+        "pt": "Facilitar o processo de orçamento via WhatsApp de uma empresa de instalação de telas mosquiteiras.",
+        "en": "Make WhatsApp quoting easier for a company that installs window screens."
+      },
+      "solucao": {
+        "pt": "Uma ferramenta que recebe altura, largura e ambiente, calcula a área e o valor, e permite copiar o orçamento formatado para envio.",
+        "en": "A tool that takes height, width, and room, calculates area and price, and lets the user copy the formatted quote to send."
+      },
+      "papel": {
+        "pt": "Desenvolvi o projeto sozinho, com auxílio de IA.",
+        "en": "I developed the project on my own, with AI assistance."
+      },
+      "tecnologiasDetalhe": [
+        "Python",
+        "Tkinter",
+        "SQLite"
+      ]
+    },
+    {
+      "slug": "projeto-mosquiteira-html",
+      "secoes": [
+        "mosquiteira"
+      ],
+      "repo": "projeto-mosquiteira",
+      "nome": {
+        "pt": "projeto-mosquiteira",
+        "en": "projeto-mosquiteira"
+      },
+      "descricao": {
+        "pt": "Orçamento de telas mosquiteiras no navegador, com cálculo automático e envio pelo WhatsApp.",
+        "en": "Browser-based window screen quoting, with automatic pricing and WhatsApp delivery."
+      },
+      "tecnologias": [
+        "HTML",
+        "JavaScript",
+        "WhatsApp"
+      ],
+      "problema": {
+        "pt": "Reduzir o tempo e as tarefas manuais entre a solicitação e o envio de cada orçamento.",
+        "en": "Reduce the time and manual work between a request and sending each quote."
+      },
+      "solucao": {
+        "pt": "O objetivo foi reduzir o tempo entre a solicitação e o envio do orçamento, organizando um fluxo mais direto, repetível e menos dependente de execução manual em cada atendimento.",
+        "en": "The goal was to reduce the time between a customer request and quote delivery by creating a more direct, repeatable workflow that relies less on manual execution for each interaction."
+      },
+      "papel": {
+        "pt": "Desenvolvi o projeto sozinho, com auxílio de IA.",
+        "en": "I developed the project on my own, with AI assistance."
+      },
+      "enderecosAntigos": [
+        "orçamentos",
+        "projetos/automacao-de-orcamentos.html"
+      ],
+      "tecnologiasDetalhe": [
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "WhatsApp"
+      ],
+      "entregas": [
+        {
+          "pt": "Automação da criação e envio de orçamentos.",
+          "en": "Automated quote creation and delivery."
+        },
+        {
+          "pt": "Padronização de etapas do processo comercial.",
+          "en": "Standardized stages across the sales process."
+        },
+        {
+          "pt": "Redução de esforço manual em tarefas repetitivas.",
+          "en": "Reduced manual effort in repetitive tasks."
+        },
+        {
+          "pt": "Mais velocidade e previsibilidade no atendimento.",
+          "en": "Faster and more predictable customer service."
+        }
+      ],
+      "destaques": [
+        {
+          "titulo": {
+            "pt": "Resposta mais rápida",
+            "en": "Faster response"
+          },
+          "texto": {
+            "pt": "O fluxo diminui o tempo necessário para transformar demanda em orçamento enviado.",
+            "en": "The workflow reduces the time required to turn a customer request into a delivered quote."
+          }
+        },
+        {
+          "titulo": {
+            "pt": "Padronização",
+            "en": "Consistency"
+          },
+          "texto": {
+            "pt": "Informações enviadas com mais consistência e menor chance de falha operacional.",
+            "en": "Information is delivered more consistently, with a lower risk of operational errors."
+          }
+        },
+        {
+          "titulo": {
+            "pt": "Escala operacional",
+            "en": "Operational scale"
+          },
+          "texto": {
+            "pt": "Processo mais eficiente para lidar com mais solicitações sem crescer na mesma proporção de esforço.",
+            "en": "A more efficient process for handling additional requests without increasing effort at the same rate."
+          }
+        }
+      ],
+      "imagens": [
+        {
+          "arquivo": "assets/automacao-orcamentos/01-formulario-orcamento.png",
+          "largura": 418,
+          "altura": 842,
+          "alt": {
+            "pt": "Formulário de orçamento de telas mosquiteiras",
+            "en": "Mosquito-screen quote form"
+          },
+          "legenda": {
+            "pt": "Interface do orçamento com coleta de dados do cliente, configuração das telas e cálculo automático do total.",
+            "en": "Quote interface for collecting customer details, configuring screens, and calculating the total automatically."
+          }
+        },
+        {
+          "arquivo": "assets/automacao-orcamentos/02-envio-whatsapp.webp",
+          "largura": 1842,
+          "altura": 591,
+          "alt": {
+            "pt": "Fluxo de envio do orçamento pelo WhatsApp",
+            "en": "WhatsApp quote-delivery workflow"
+          },
+          "legenda": {
+            "pt": "Saída do fluxo pelo WhatsApp Web, com a mensagem do orçamento pronta para abertura e envio direto ao cliente.",
+            "en": "WhatsApp Web output with the complete quote message ready to open and send directly to the customer."
+          }
+        }
+      ]
+    },
+    {
+      "slug": "site-mosquiteira",
+      "secoes": [
+        "mosquiteira"
+      ],
+      "repo": "site-mosquiteira.com",
+      "nome": {
+        "pt": "site-mosquiteira.com",
+        "en": "site-mosquiteira.com"
+      },
+      "descricao": {
+        "pt": "Site da Mosquiteira.com, com catálogo e pedido de orçamento por fotos no WhatsApp.",
+        "en": "Mosquiteira.com website, with a catalog and photo-based quote requests over WhatsApp."
+      },
+      "tecnologias": [
+        "React",
+        "Vite",
+        "CSS"
+      ],
+      "problema": {
+        "pt": "O site anterior da empresa estava antigo e ultrapassado.",
+        "en": "The company’s previous website was old and outdated."
+      },
+      "solucao": {
+        "pt": "O cliente envia fotos e medidas iniciais pelo WhatsApp e recebe o orçamento online. O site também apresenta os modelos e explica cada etapa, da conferência à instalação.",
+        "en": "Customers send photos and initial measurements over WhatsApp and get a quote online. The site also presents the models and explains each step, from on-site checks to installation."
+      },
+      "papel": {
+        "pt": "Desenvolvi o projeto sozinho, com auxílio de IA.",
+        "en": "I developed the project on my own, with AI assistance."
+      },
+      "tecnologiasDetalhe": [
+        "React",
+        "React Router",
+        "Vite",
+        "JavaScript",
+        "CSS",
+        "Playwright",
+        "GitHub Actions"
+      ]
+    },
+    {
+      "slug": "sistema-mosquiteira",
+      "secoes": [
+        "mosquiteira",
+        "sistemas"
+      ],
+      "repo": null,
+      "nome": {
+        "pt": "sistema-mosquiteira.com",
+        "en": "sistema-mosquiteira.com"
+      },
+      "descricao": {
+        "pt": "Sistema interno que reúne clientes, orçamentos, agenda, logística, estoque, financeiro e produção.",
+        "en": "Internal system covering customers, quotes, scheduling, logistics, inventory, finance, and production."
+      },
+      "privado": true,
+      "linguagem": "JavaScript",
+      "status": "ativo",
+      "tecnologias": [
+        "React",
+        "Express",
+        "SQLite"
+      ],
+      "problema": {
+        "pt": "As rotinas comerciais e administrativas dependiam de planilhas, mensagens e controles soltos.",
+        "en": "Sales and administrative routines relied on spreadsheets, messages, and scattered records."
+      },
+      "solucao": {
+        "pt": "O sistema foi desenhado para transformar rotinas comerciais e administrativas da Mosquiteira.com em um painel único, com módulos que funcionam como apps internos para cada área da operação.",
+        "en": "The system was designed to turn Mosquiteira.com's sales and administrative routines into a single dashboard, with modules that work as internal apps for each area of the operation."
+      },
+      "papel": {
+        "pt": "Levantamento de requisitos diretamente com a operação e desenvolvimento das funcionalidades de clientes, orçamentos, agenda, serviços e localização.",
+        "en": "Gathered requirements directly from the operations team and developed the customer, quote, scheduling, service, and location features."
+      },
+      "enderecosAntigos": [
+        "mosquiteira.com-sistema",
+        "projetos/sistema-mosquiteira.html"
+      ],
+      "tecnologiasDetalhe": [
+        "React 19",
+        "Vite",
+        "React Router",
+        "CSS modular",
+        "Maps JavaScript API",
+        "Node.js",
+        "Express",
+        "SQLite",
+        "API REST",
+        "CORS",
+        "JWT/HMAC",
+        "scrypt",
+        "PDFKit",
+        "Oracle Cloud",
+        "Ubuntu Server",
+        "VM Linux"
+      ],
+      "entregas": [
+        {
+          "pt": "Centralização da operação interna em módulos de clientes, orçamentos, agenda, logística, estoque, financeiro e produção.",
+          "en": "Centralized internal operations across customer, quote, scheduling, logistics, inventory, finance, and production modules."
+        },
+        {
+          "pt": "Autenticação com rotas protegidas, token assinado, hash de senha com scrypt e limite simples de tentativas de login.",
+          "en": "Protected routes with signed-token authentication, scrypt password hashing, and basic login rate limiting."
+        },
+        {
+          "pt": "Experiência mobile-first com uso de 100dvh, safe-area, áreas de toque maiores e telas ajustadas para iPhone, Android e desktop.",
+          "en": "A mobile-first experience using 100dvh, safe-area support, larger touch targets, and layouts optimized for iPhone, Android, and desktop."
+        },
+        {
+          "pt": "Geração e visualização de PDFs com token para iframe/download, mantendo o fluxo protegido.",
+          "en": "Protected PDF generation and preview through token-secured iframe and download flows."
+        }
+      ],
+      "destaques": [
+        {
+          "titulo": {
+            "pt": "Operação em uma tela",
+            "en": "One operational hub"
+          },
+          "texto": {
+            "pt": "As áreas principais da empresa ficam acessíveis a partir de um painel único, reduzindo alternância entre planilhas, mensagens e controles soltos.",
+            "en": "The company's main areas are accessible from a single dashboard, reducing the need to switch between spreadsheets, messages, and disconnected controls."
+          }
+        },
+        {
+          "titulo": {
+            "pt": "Uso real no celular",
+            "en": "Built for real mobile use"
+          },
+          "texto": {
+            "pt": "A interface foi ajustada para telas pequenas, com inputs seguros para iOS, botões maiores e modais que ocupam melhor o espaço disponível.",
+            "en": "The interface is optimized for small screens, with iOS-safe inputs, larger buttons, and modals that make better use of the available space."
+          }
+        },
+        {
+          "titulo": {
+            "pt": "Base pronta para expansão",
+            "en": "Ready to expand"
+          },
+          "texto": {
+            "pt": "O projeto já mapeia próximos módulos como PWA, funil de orçamentos, follow-up automático, assinatura digital, backup e relatórios financeiros avançados.",
+            "en": "The roadmap includes a PWA, quote pipeline, automated follow-up, digital signatures, backups, and advanced financial reporting."
+          }
+        }
+      ],
+      "arquitetura": [
+        {
+          "titulo": {
+            "pt": "Frontend por módulos",
+            "en": "Modular frontend"
+          },
+          "texto": {
+            "pt": "Aplicação React com Vite, React Router e páginas separadas para agenda, clientes, orçamentos, financeiro, estoque, produção, logística e cadastro público.",
+            "en": "A React and Vite application with React Router and dedicated pages for scheduling, customers, quotes, finance, inventory, production, logistics, and public registration."
+          }
+        },
+        {
+          "titulo": {
+            "pt": "Backend protegido",
+            "en": "Protected backend"
+          },
+          "texto": {
+            "pt": "API Express com rotas internas autenticadas para clientes, orçamentos, PDFs e agendamentos, além de rota pública para cadastro de clientes.",
+            "en": "An Express API with authenticated internal routes for customers, quotes, PDFs, and appointments, plus a public customer-registration route."
+          }
+        },
+        {
+          "titulo": {
+            "pt": "Dados e documentos",
+            "en": "Data and documents"
+          },
+          "texto": {
+            "pt": "Persistência em SQLite via node:sqlite, geração de PDF com PDFKit e variáveis de ambiente para porta, origem do frontend, credenciais iniciais e segredo do token.",
+            "en": "SQLite persistence through node:sqlite, PDF generation with PDFKit, and environment variables for the port, frontend origin, initial credentials, and token secret."
+          }
+        },
+        {
+          "titulo": {
+            "pt": "Deploy em cloud",
+            "en": "Cloud deployment"
+          },
+          "texto": {
+            "pt": "Projeto publicado em uma máquina Ubuntu na Oracle Cloud, com ambiente Linux para hospedar a aplicação e manter backend, variáveis de ambiente e arquivos do sistema sob controle.",
+            "en": "The project runs on an Ubuntu machine in Oracle Cloud, providing a controlled Linux environment for the application, backend, environment variables, and system files."
+          }
+        }
+      ],
+      "imagens": [
+        {
+          "arquivo": "assets/mosquiteira-sistema/painel.webp",
+          "largura": 946,
+          "altura": 883,
+          "alt": {
+            "pt": "Painel principal do sistema Mosquiteira.com",
+            "en": "Mosquiteira.com Management System main dashboard"
+          },
+          "legenda": {
+            "pt": "Painel principal com acesso aos módulos em formato de apps, topo com logo, usuário logado e saída segura.",
+            "en": "Main dashboard with app-style access to every module, the company logo, signed-in user, and secure sign-out."
+          }
+        },
+        {
+          "arquivo": "assets/mosquiteira-sistema/clientes.webp",
+          "largura": 1001,
+          "altura": 314,
+          "alt": {
+            "pt": "Lista de clientes do sistema Mosquiteira.com",
+            "en": "Mosquiteira.com customer list"
+          },
+          "legenda": {
+            "pt": "Gestão de clientes com busca, leitura rápida de cadastro e acesso aos detalhes comerciais.",
+            "en": "Customer management with search, at-a-glance registration details, and access to sales information."
+          }
+        },
+        {
+          "arquivo": "assets/mosquiteira-sistema/orcamentos.webp",
+          "largura": 1001,
+          "altura": 432,
+          "alt": {
+            "pt": "Lista de orçamentos do sistema Mosquiteira.com",
+            "en": "Mosquiteira.com quote list"
+          },
+          "legenda": {
+            "pt": "Lista de orçamentos para acompanhar solicitações, status e histórico do atendimento.",
+            "en": "Quote list for tracking requests, statuses, and customer service history."
+          }
+        },
+        {
+          "arquivo": "assets/mosquiteira-sistema/novo-orcamento.webp",
+          "largura": 910,
+          "altura": 783,
+          "alt": {
+            "pt": "Criação de novo orçamento no sistema Mosquiteira.com",
+            "en": "Creating a new quote in the Mosquiteira.com system"
+          },
+          "legenda": {
+            "pt": "Fluxo de novo orçamento com dados do cliente, itens, medidas e cálculo para reduzir retrabalho comercial.",
+            "en": "New quote workflow with customer details, items, measurements, and calculations to reduce sales rework."
+          }
+        },
+        {
+          "arquivo": "assets/mosquiteira-sistema/item-orcamento.webp",
+          "largura": 846,
+          "altura": 661,
+          "alt": {
+            "pt": "Edição de item de orçamento no sistema Mosquiteira.com",
+            "en": "Editing a quote item in the Mosquiteira.com system"
+          },
+          "legenda": {
+            "pt": "Edição detalhada dos itens do orçamento, mantendo medidas, materiais e valores organizados no mesmo fluxo.",
+            "en": "Detailed quote-item editing that keeps measurements, materials, and prices organized in one workflow."
+          }
+        },
+        {
+          "arquivo": "assets/mosquiteira-sistema/agenda.webp",
+          "largura": 1003,
+          "altura": 877,
+          "alt": {
+            "pt": "Agenda operacional do sistema Mosquiteira.com",
+            "en": "Mosquiteira.com operations schedule"
+          },
+          "legenda": {
+            "pt": "Agenda operacional para organizar visitas, instalações, compromissos e etapas do atendimento.",
+            "en": "Operations calendar for organizing visits, installations, appointments, and service stages."
+          }
+        },
+        {
+          "arquivo": "assets/mosquiteira-sistema/mapa.webp",
+          "largura": 999,
+          "altura": 875,
+          "alt": {
+            "pt": "Mapa e logística do sistema Mosquiteira.com",
+            "en": "Mosquiteira.com map and logistics module"
+          },
+          "legenda": {
+            "pt": "Módulo de mapa e logística com apoio da Maps JavaScript API para leitura territorial e planejamento de deslocamentos.",
+            "en": "Map and logistics module powered by the Maps JavaScript API for territory analysis and route planning."
+          }
+        },
+        {
+          "arquivo": "assets/mosquiteira-sistema/estoque.webp",
+          "largura": 900,
+          "altura": 778,
+          "alt": {
+            "pt": "Controle de estoque do sistema Mosquiteira.com",
+            "en": "Mosquiteira.com inventory control"
+          },
+          "legenda": {
+            "pt": "Controle de estoque para materiais e insumos, preparando base para alertas e reposição inteligente.",
+            "en": "Inventory control for materials and supplies, establishing a foundation for alerts and smart replenishment."
+          }
+        },
+        {
+          "arquivo": "assets/mosquiteira-sistema/dashboard-financeiro.webp",
+          "largura": 901,
+          "altura": 696,
+          "alt": {
+            "pt": "Dashboard financeiro do sistema Mosquiteira.com",
+            "en": "Mosquiteira.com financial dashboard"
+          },
+          "legenda": {
+            "pt": "Dashboard financeiro com visão de contas, indicadores e acompanhamento da saúde operacional.",
+            "en": "Financial dashboard with account summaries, indicators, and operational health monitoring."
+          }
+        },
+        {
+          "arquivo": "assets/mosquiteira-sistema/contas-a-pagar.webp",
+          "largura": 895,
+          "altura": 790,
+          "alt": {
+            "pt": "Contas a pagar no sistema Mosquiteira.com",
+            "en": "Accounts payable in the Mosquiteira.com system"
+          },
+          "legenda": {
+            "pt": "Contas a pagar para controlar compromissos financeiros e reduzir perda de prazos.",
+            "en": "Accounts payable management for controlling financial commitments and preventing missed due dates."
+          }
+        },
+        {
+          "arquivo": "assets/mosquiteira-sistema/contas-a-receber.webp",
+          "largura": 897,
+          "altura": 791,
+          "alt": {
+            "pt": "Contas a receber no sistema Mosquiteira.com",
+            "en": "Accounts receivable in the Mosquiteira.com system"
+          },
+          "legenda": {
+            "pt": "Contas a receber para acompanhar entradas previstas, recebimentos e pendências.",
+            "en": "Accounts receivable management for tracking expected income, completed payments, and outstanding balances."
+          }
+        },
+        {
+          "arquivo": "assets/mosquiteira-sistema/maquina-cartao.webp",
+          "largura": 901,
+          "altura": 640,
+          "alt": {
+            "pt": "Controle de máquinas de cartão no sistema Mosquiteira.com",
+            "en": "Card terminal management in the Mosquiteira.com system"
+          },
+          "legenda": {
+            "pt": "Controle de máquinas de cartão e operações financeiras ligadas aos recebimentos.",
+            "en": "Card terminal and payment-operation management connected to incoming payments."
+          }
+        },
+        {
+          "arquivo": "assets/mosquiteira-sistema/producao.webp",
+          "largura": 905,
+          "altura": 723,
+          "alt": {
+            "pt": "Módulo de produção do sistema Mosquiteira.com",
+            "en": "Mosquiteira.com production module"
+          },
+          "legenda": {
+            "pt": "Módulo de produção para acompanhar execução, etapas internas e evolução dos pedidos.",
+            "en": "Production module for monitoring execution, internal stages, and order progress."
+          }
+        }
+      ]
+    },
+    {
+      "slug": "orcamento-brasileiro-2014-2025",
+      "secoes": [
+        "analise-de-dados"
+      ],
+      "repo": "comparacao-orcamento-brasileiro-2014x2025",
+      "nome": {
+        "pt": "Comparação do Orçamento Brasileiro (2014 × 2025)",
+        "en": "Brazilian Federal Budget Comparison (2014 × 2025)"
+      },
+      "descricao": {
+        "pt": "Análise e dashboard do orçamento federal de 2014 e 2025, com correção pelo IPCA.",
+        "en": "Analysis and dashboard of the 2014 and 2025 federal budgets, adjusted for inflation (IPCA)."
+      },
+      "logo": {
+        "arquivo": "assets/logos/govbr.svg",
+        "alt": {
+          "pt": "Logo do gov.br",
+          "en": "gov.br logo"
+        }
+      },
+      "tecnologias": [
+        "Python",
+        "HTML",
+        "Jupyter Notebook"
+      ],
+      "problema": {
+        "pt": "Comparar a execução do orçamento federal em dois anos distantes, com valores de épocas diferentes.",
+        "en": "Compare federal budget execution in two distant years, with amounts from different periods."
+      },
+      "solucao": {
+        "pt": "Tratamento dos dados, correção monetária pelo IPCA, harmonização institucional, controles de qualidade e um dashboard que funciona offline.",
+        "en": "Data cleaning, IPCA inflation adjustment, institutional mapping, quality checks, and a dashboard that works offline."
+      },
+      "papel": {
+        "pt": "Desenvolvi o projeto sozinho, com auxílio de IA.",
+        "en": "I developed the project on my own, with AI assistance."
+      },
+      "tecnologiasDetalhe": [
+        "Python",
+        "Jupyter Notebook",
+        "HTML",
+        "CSS"
+      ]
+    },
+    {
+      "slug": "renuncias-fiscais-santos",
+      "secoes": [
+        "analise-de-dados"
+      ],
+      "repo": "RENUNCIAS_FISCAIS_SANTOS_SP",
+      "nome": {
+        "pt": "Renúncias Fiscais em Santos",
+        "en": "Tax Expenditures in Santos"
+      },
+      "descricao": {
+        "pt": "Análise dos beneficiários de renúncias fiscais em Santos, com dados do Portal da Transparência.",
+        "en": "Analysis of tax expenditure beneficiaries in Santos, using Transparency Portal data."
+      },
+      "logo": {
+        "arquivo": "assets/logos/fontes-renuncias.webp",
+        "alt": {
+          "pt": "Logos da Prefeitura de Santos, do Governo de São Paulo e do Governo Federal",
+          "en": "Santos City Hall, São Paulo State, and Federal Government logos"
+        }
+      },
+      "demo": "https://sawxor19.github.io/RENUNCIAS_FISCAIS_SANTOS_SP/dashboard_renuncias_santos.html",
+      "tecnologias": [
+        "Python",
+        "Pandas",
+        "Chart.js"
+      ],
+      "problema": {
+        "pt": "A base pública é extensa e não mostra de imediato onde estão os maiores valores, quais setores pesam mais e quais benefícios explicam o total.",
+        "en": "The public dataset is large and does not readily show where the highest amounts are, which sectors weigh most, or which benefits explain the total."
+      },
+      "solucao": {
+        "pt": "O trabalho combina exploração de dados, interpretação metodológica e design de dashboard para destacar concentração, setores dominantes, tipos de benefício e limites do que pode ou não ser inferido diretamente da base.",
+        "en": "The work combines data exploration, methodological interpretation, and dashboard design to highlight concentration, dominant sectors, benefit types, and the limits of what can and cannot be inferred directly from the dataset."
+      },
+      "papel": {
+        "pt": "Desenvolvi o projeto sozinho, com auxílio de IA.",
+        "en": "I developed the project on my own, with AI assistance."
+      },
+      "enderecosAntigos": [
+        "renunciasfiscais",
+        "projetos/analise-descritiva.html"
+      ],
+      "tecnologiasDetalhe": [
+        "Python",
+        "Pandas",
+        "NumPy",
+        "Matplotlib",
+        "Jupyter Notebook",
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "Chart.js"
+      ],
+      "entregas": [
+        {
+          "pt": "Leitura rápida da concentração dos maiores registros da base.",
+          "en": "A quick view of concentration among the dataset's largest records."
+        },
+        {
+          "pt": "Visualização do peso setorial das empresas beneficiadas.",
+          "en": "A visualization of the sector weight of beneficiary companies."
+        },
+        {
+          "pt": "Comparação entre tipos de benefício mais recorrentes.",
+          "en": "A comparison of the most frequently occurring benefit types."
+        },
+        {
+          "pt": "Notas metodológicas para separar renúncia fiscal observada de perda direta de arrecadação municipal.",
+          "en": "Methodological notes distinguishing observed tax expenditures from direct losses in municipal tax revenue."
+        }
+      ],
+      "destaques": [
+        {
+          "titulo": {
+            "pt": "Recorte territorial claro",
+            "en": "Clear geographic scope"
+          },
+          "texto": {
+            "pt": "O painel organiza a leitura especificamente para empresas sediadas em Santos, sem diluir o contexto local.",
+            "en": "The dashboard focuses specifically on companies headquartered in Santos, preserving the local context."
+          }
+        },
+        {
+          "titulo": {
+            "pt": "Leitura metodológica honesta",
+            "en": "Methodological transparency"
+          },
+          "texto": {
+            "pt": "Os blocos explicam o que a base permite afirmar e onde estão os limites da interpretação sobre arrecadação.",
+            "en": "The content explains what the dataset supports and where the limits of revenue-related interpretation lie."
+          }
+        },
+        {
+          "titulo": {
+            "pt": "Comunicação pública",
+            "en": "Public communication"
+          },
+          "texto": {
+            "pt": "O layout foi pensado para tornar uma base técnica mais compreensível para leitura executiva e apresentação pública.",
+            "en": "The layout makes a technical dataset easier to understand in executive reviews and public presentations."
+          }
+        }
+      ],
+      "imagens": [
+        {
+          "arquivo": "assets/analise-renuncias/01-visao-geral.png",
+          "largura": 1029,
+          "altura": 800,
+          "alt": {
+            "pt": "Visão geral do dashboard de renúncias fiscais em Santos",
+            "en": "Overview of the Tax Expenditures in Santos dashboard"
+          },
+          "legenda": {
+            "pt": "Abertura do painel com contexto metodológico, resumo do recorte territorial e principais indicadores agregados da base.",
+            "en": "Dashboard opening with methodological context, a summary of the geographic scope, and the dataset's main aggregate indicators."
+          }
+        },
+        {
+          "arquivo": "assets/analise-renuncias/02-graficos.webp",
+          "largura": 1022,
+          "altura": 868,
+          "alt": {
+            "pt": "Gráficos do dashboard de renúncias fiscais em Santos",
+            "en": "Charts from the Tax Expenditures in Santos dashboard"
+          },
+          "legenda": {
+            "pt": "Bloco visual com curva de concentração, distribuição do total, setores com maior peso e tipos de benefício predominantes.",
+            "en": "A visual section featuring the concentration curve, total distribution, highest-weight sectors, and predominant benefit types."
+          }
+        },
+        {
+          "arquivo": "assets/analise-renuncias/03-ranking-notas.png",
+          "largura": 910,
+          "altura": 813,
+          "alt": {
+            "pt": "Ranking e notas de leitura do dashboard de renúncias fiscais em Santos",
+            "en": "Ranking and interpretation notes from the Tax Expenditures in Santos dashboard"
+          },
+          "legenda": {
+            "pt": "Fechamento com ranking dos registros dominantes e notas de leitura para evitar interpretações incorretas sobre arrecadação municipal.",
+            "en": "A closing ranking of dominant records with interpretation notes that help prevent incorrect conclusions about municipal tax revenue."
+          }
+        }
+      ]
+    },
+    {
+      "slug": "votacao-unidade-popular",
+      "secoes": [
+        "analise-de-dados"
+      ],
+      "repo": "UP-BAIXADA-SANTISTA",
+      "nome": {
+        "pt": "Análise da Votação da Unidade Popular (Baixada Santista)",
+        "en": "Unidade Popular Vote Analysis (Baixada Santista)"
+      },
+      "descricao": {
+        "pt": "Dashboard para explorar os votos por cargo, candidatura e município da Baixada Santista.",
+        "en": "Dashboard for exploring votes by office, candidate, and municipality in Baixada Santista."
+      },
+      "logo": {
+        "arquivo": "assets/logos/unidade-popular.webp",
+        "alt": {
+          "pt": "Logo da Unidade Popular",
+          "en": "Unidade Popular logo"
+        },
+        "preencher": true
+      },
+      "tecnologias": [
+        "React",
+        "Vite",
+        "Recharts"
+      ],
+      "problema": {
+        "pt": "Um coordenador de núcleo do partido pediu uma análise concreta da votação na Baixada Santista.",
+        "en": "A local party coordinator asked for a concrete analysis of the vote in Baixada Santista."
+      },
+      "solucao": {
+        "pt": "Mapa, ranking e filtros sincronizados, com exportação dos dados em CSV e link para compartilhar o recorte.",
+        "en": "Synchronized map, ranking, and filters, with CSV export and a link to share the current view."
+      },
+      "papel": {
+        "pt": "Desenvolvi o projeto sozinho, com auxílio de IA.",
+        "en": "I developed the project on my own, with AI assistance."
+      },
+      "tecnologiasDetalhe": [
+        "React",
+        "Vite",
+        "Tailwind CSS",
+        "Recharts",
+        "D3 Geo",
+        "Vitest",
+        "Playwright",
+        "GitHub Actions"
+      ]
+    },
+    {
+      "slug": "reforma-agraria",
+      "secoes": [
+        "trabalhos-academicos"
+      ],
+      "repo": "reforma-agraria",
+      "nome": {
+        "pt": "Reforma Agrária no Brasil",
+        "en": "Agrarian Reform in Brazil"
+      },
+      "descricao": {
+        "pt": "Projeto de extensão curricular da Unisanta (2025) sobre o uso da terra no Brasil, com gráficos e dados públicos.",
+        "en": "Unisanta curricular extension project (2025) on land use in Brazil, with charts and public data."
+      },
+      "logo": {
+        "arquivo": "assets/logos/unisanta.webp",
+        "alt": {
+          "pt": "Logo da Unisanta",
+          "en": "Unisanta logo"
+        }
+      },
+      "tecnologias": [
+        "HTML",
+        "JavaScript",
+        "Chart.js"
+      ],
+      "problema": {
+        "pt": "O tema é denso, com conteúdos longos e dados distribuídos em blocos extensos.",
+        "en": "The topic is dense, with long content and data spread across large blocks."
+      },
+      "solucao": {
+        "pt": "A proposta deste projeto foi organizar um tema denso em uma interface mais amigável, capaz de facilitar leitura, navegação e entendimento do conteúdo por diferentes públicos.",
+        "en": "The project organizes a dense subject in a friendlier interface designed to make reading, navigation, and comprehension easier for different audiences."
+      },
+      "papel": {
+        "pt": "Desenvolvi o projeto sozinho, com auxílio de IA.",
+        "en": "I developed the project on my own, with AI assistance."
+      },
+      "enderecosAntigos": [
+        "reformaagraria",
+        "projetos/reforma-agraria-interativa.html"
+      ],
+      "tecnologiasDetalhe": [
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "Chart.js"
+      ],
+      "entregas": [
+        {
+          "pt": "Dar clareza a conteúdos longos e dados distribuídos em blocos extensos.",
+          "en": "Bring clarity to long-form content and data distributed across extensive sections."
+        },
+        {
+          "pt": "Melhorar a organização visual de uma página informativa.",
+          "en": "Improve the visual organization of an informational page."
+        },
+        {
+          "pt": "Tornar a leitura mais direta e acessível em ambiente web.",
+          "en": "Make reading more direct and accessible on the web."
+        },
+        {
+          "pt": "Transformar informação em presença digital com melhor comunicação.",
+          "en": "Turn information into a more effective digital presence."
+        }
+      ],
+      "destaques": [
+        {
+          "titulo": {
+            "pt": "Leitura simplificada",
+            "en": "Simplified reading"
+          },
+          "texto": {
+            "pt": "Estrutura que ajuda o conteúdo a ser consumido com mais facilidade.",
+            "en": "A structure that makes the content easier to consume."
+          }
+        },
+        {
+          "titulo": {
+            "pt": "Comunicação visual",
+            "en": "Visual communication"
+          },
+          "texto": {
+            "pt": "Hierarquia de informação clara para reforçar entendimento e contexto.",
+            "en": "A clear information hierarchy that reinforces understanding and context."
+          }
+        },
+        {
+          "titulo": {
+            "pt": "Presença digital",
+            "en": "Digital presence"
+          },
+          "texto": {
+            "pt": "Projeto orientado a tornar informação mais acessível no ambiente online.",
+            "en": "A project designed to make information more accessible online."
+          }
+        }
+      ],
+      "imagens": [
+        {
+          "arquivo": "assets/reforma-agraria/01-introducao.webp",
+          "largura": 1067,
+          "altura": 896,
+          "alt": {
+            "pt": "Introdução do projeto Reforma Agrária Educativa",
+            "en": "Interactive Agrarian Reform introduction"
+          },
+          "legenda": {
+            "pt": "Abertura do projeto com proposta central, resumo do tema e estrutura inicial de navegação por seções.",
+            "en": "Opening section with the project's central proposition, a subject overview, and the initial section-based navigation."
+          }
+        },
+        {
+          "arquivo": "assets/reforma-agraria/02-historia.webp",
+          "largura": 1058,
+          "altura": 896,
+          "alt": {
+            "pt": "Seção de história da Reforma Agrária Educativa",
+            "en": "Interactive Agrarian Reform history section"
+          },
+          "legenda": {
+            "pt": "Bloco histórico com linha de raciocínio sobre posse da terra, período colonial, Lei de Terras e concentração fundiária.",
+            "en": "Historical narrative covering land ownership, the colonial period, the Land Law, and land concentration."
+          }
+        },
+        {
+          "arquivo": "assets/reforma-agraria/03-argumentos-contrarios.webp",
+          "largura": 1051,
+          "altura": 899,
+          "alt": {
+            "pt": "Seção de argumentos contrários da Reforma Agrária Educativa",
+            "en": "Interactive Agrarian Reform counterarguments section"
+          },
+          "legenda": {
+            "pt": "Painel que organiza os argumentos contrários à reforma agrária e apresenta cada ponto em formato de acordeon.",
+            "en": "A panel that organizes arguments against agrarian reform and presents each point in an accordion format."
+          }
+        },
+        {
+          "arquivo": "assets/reforma-agraria/04-projecoes.webp",
+          "largura": 1053,
+          "altura": 786,
+          "alt": {
+            "pt": "Seção de projeções da Reforma Agrária Educativa",
+            "en": "Interactive Agrarian Reform projections section"
+          },
+          "legenda": {
+            "pt": "Seção de projeções com explicação do uso da terra e visualização do crescimento da área urbanizada ao longo do tempo.",
+            "en": "A projections section explaining land use and visualizing the growth of urbanized areas over time."
+          }
+        },
+        {
+          "arquivo": "assets/reforma-agraria/05-projecoes-grafico.webp",
+          "largura": 751,
+          "altura": 635,
+          "alt": {
+            "pt": "Gráfico de uso agrícola na Reforma Agrária Educativa",
+            "en": "Agricultural land-use chart in Interactive Agrarian Reform"
+          },
+          "legenda": {
+            "pt": "Gráfico complementar com leitura comparativa de culturas agrícolas e interpretação textual para reforçar o argumento visual.",
+            "en": "A supporting chart comparing agricultural crops, with explanatory text that reinforces the visual argument."
+          }
+        },
+        {
+          "arquivo": "assets/reforma-agraria/06-paradoxo-uso-terra.webp",
+          "largura": 1067,
+          "altura": 904,
+          "alt": {
+            "pt": "Seção do paradoxo do uso da terra na Reforma Agrária Educativa",
+            "en": "Land-use paradox section in Interactive Agrarian Reform"
+          },
+          "legenda": {
+            "pt": "Discussão do paradoxo entre agronegócio e reforma agrária, com foco em soja, arroz e consolidação do latifúndio exportador.",
+            "en": "A discussion of the tension between agribusiness and agrarian reform, focusing on soybeans, rice, and the consolidation of export-oriented large estates."
+          }
+        },
+        {
+          "arquivo": "assets/reforma-agraria/07-conflitos-campo.webp",
+          "largura": 1061,
+          "altura": 898,
+          "alt": {
+            "pt": "Seção de conflitos no campo na Reforma Agrária Educativa",
+            "en": "Rural conflicts section in Interactive Agrarian Reform"
+          },
+          "legenda": {
+            "pt": "Resumo dos conflitos no campo com destaque para violência, disputas territoriais e impactos sociais ligados ao tema.",
+            "en": "An overview of rural conflicts, highlighting violence, territorial disputes, and the subject's social impacts."
+          }
+        },
+        {
+          "arquivo": "assets/reforma-agraria/08-desafios.webp",
+          "largura": 1057,
+          "altura": 894,
+          "alt": {
+            "pt": "Seção de desafios da Reforma Agrária Educativa",
+            "en": "Challenges section in Interactive Agrarian Reform"
+          },
+          "legenda": {
+            "pt": "Seção sobre o desafio de classificar a terra improdutiva, com explicação jurídica e limites de fiscalização e inventário.",
+            "en": "A section on the challenge of classifying unproductive land, including its legal definition and the limits of inspection and land inventories."
+          }
+        },
+        {
+          "arquivo": "assets/reforma-agraria/09-politicas.webp",
+          "largura": 1058,
+          "altura": 900,
+          "alt": {
+            "pt": "Seção de políticas da Reforma Agrária Educativa",
+            "en": "Policy section in Interactive Agrarian Reform"
+          },
+          "legenda": {
+            "pt": "Painel de políticas e instrumentos que favorecem o agronegócio, organizado em tópicos de fácil consulta.",
+            "en": "A panel of policies and instruments that favor agribusiness, organized into easy-to-scan topics."
+          }
+        },
+        {
+          "arquivo": "assets/reforma-agraria/10-plano-pratico.webp",
+          "largura": 1055,
+          "altura": 869,
+          "alt": {
+            "pt": "Plano prático da Reforma Agrária Educativa",
+            "en": "Interactive Agrarian Reform practical plan"
+          },
+          "legenda": {
+            "pt": "Primeira parte do plano prático com critérios de distribuição, seleção de beneficiários e mecanismos de alocação.",
+            "en": "The first part of a practical plan covering distribution criteria, beneficiary selection, and allocation mechanisms."
+          }
+        },
+        {
+          "arquivo": "assets/reforma-agraria/11-plano-pratico-continuacao.png",
+          "largura": 747,
+          "altura": 469,
+          "alt": {
+            "pt": "Continuação do plano prático da Reforma Agrária Educativa",
+            "en": "Continuation of the Interactive Agrarian Reform practical plan"
+          },
+          "legenda": {
+            "pt": "Continuação do plano com cronograma, sustentabilidade financeira, checklist final e proposta de distribuição resumida.",
+            "en": "The plan's continuation, covering timelines, financial sustainability, a final checklist, and a summarized distribution proposal."
+          }
+        },
+        {
+          "arquivo": "assets/reforma-agraria/12-conclusao.webp",
+          "largura": 1062,
+          "altura": 890,
+          "alt": {
+            "pt": "Conclusão da Reforma Agrária Educativa",
+            "en": "Interactive Agrarian Reform conclusion"
+          },
+          "legenda": {
+            "pt": "Conclusão final com síntese do problema, retomada dos dados centrais e fechamento argumentativo do projeto.",
+            "en": "A final conclusion summarizing the problem, revisiting the central data, and closing the project's argument."
+          }
+        },
+        {
+          "arquivo": "assets/reforma-agraria/13-referencias.webp",
+          "largura": 1091,
+          "altura": 903,
+          "alt": {
+            "pt": "Referências da Reforma Agrária Educativa",
+            "en": "Interactive Agrarian Reform references"
+          },
+          "legenda": {
+            "pt": "Quadro de referências com base legal, dados de MapBiomas, CPT, IBGE, UFMG e outras fontes usadas na aplicação.",
+            "en": "A reference panel containing legal sources and data from MapBiomas, CPT, IBGE, UFMG, and other sources used in the application."
+          }
+        },
+        {
+          "arquivo": "assets/reforma-agraria/14-comentario.webp",
+          "largura": 1074,
+          "altura": 887,
+          "alt": {
+            "pt": "Seção de comentário da Reforma Agrária Educativa",
+            "en": "Interactive Agrarian Reform feedback section"
+          },
+          "legenda": {
+            "pt": "Encerramento com formulário de comentário incorporado para registrar feedback e interação do público.",
+            "en": "A closing section with an embedded comment form for collecting feedback and public interaction."
+          }
+        }
+      ]
+    },
+    {
+      "slug": "terras-raras",
+      "secoes": [
+        "trabalhos-academicos"
+      ],
+      "repo": "terras-raras.org",
+      "nome": {
+        "pt": "Terras Raras no Brasil",
+        "en": "Rare Earths in Brazil"
+      },
+      "descricao": {
+        "pt": "Guia ilustrado sobre terras raras: história, elementos, cadeia produtiva, usos e o cenário no Brasil.",
+        "en": "Illustrated guide to rare earths: history, elements, supply chain, uses, and the situation in Brazil."
+      },
+      "logo": {
+        "arquivo": "assets/logos/unisanta.webp",
+        "alt": {
+          "pt": "Logo da Unisanta",
+          "en": "Unisanta logo"
+        }
+      },
+      "tecnologias": [
+        "HTML",
+        "CSS",
+        "JavaScript"
+      ],
+      "problema": {
+        "pt": "Trabalho da faculdade, motivado por levar conhecimento sobre a história das terras raras e os estudos já existentes.",
+        "en": "College assignment, motivated by sharing knowledge about the history of rare earths and the existing studies."
+      },
+      "solucao": null,
+      "papel": {
+        "pt": "Desenvolvi o projeto sozinho, com auxílio de IA.",
+        "en": "I developed the project on my own, with AI assistance."
+      }
+    },
+    {
+      "slug": "historia-da-coreia",
+      "secoes": [
+        "trabalhos-academicos"
+      ],
+      "repo": "historia-coreia.md",
+      "nome": {
+        "pt": "História da Coreia",
+        "en": "History of Korea"
+      },
+      "descricao": {
+        "pt": "Texto sobre a divisão da Coreia, a guerra e o que aconteceu com os dois países depois dela.",
+        "en": "Essay on the division of Korea, the war, and what happened to both countries afterwards."
+      },
+      "logo": {
+        "arquivo": "assets/logos/coreias.webp",
+        "alt": {
+          "pt": "Bandeiras da Coreia do Norte e da Coreia do Sul",
+          "en": "Flags of North Korea and South Korea"
+        },
+        "preencher": true
+      },
+      "linguagem": "Markdown",
+      "tecnologias": [
+        "Markdown"
+      ],
+      "problema": {
+        "pt": "Minhas raízes coreanas me levaram a querer entender por que a Coreia foi dividida em duas.",
+        "en": "My Korean roots led me to want to understand why Korea was divided in two."
+      },
+      "solucao": null,
+      "papel": {
+        "pt": "Fiz o trabalho sozinho, com auxílio de IA.",
+        "en": "I did the work on my own, with AI assistance."
+      }
+    },
+    {
+      "slug": "e-clinic",
+      "secoes": [
+        "sistemas"
+      ],
+      "repo": "saas-clinica-odontologica",
+      "nome": {
+        "pt": "E-Clinic",
+        "en": "E-Clinic"
+      },
+      "descricao": {
+        "pt": "SaaS para clínicas odontológicas, com agenda, prontuário, financeiro, permissões e assinaturas.",
+        "en": "SaaS for dental clinics, with scheduling, patient records, finance, permissions, and subscriptions."
+      },
+      "logo": {
+        "arquivo": "assets/logos/e-clinic.webp",
+        "alt": {
+          "pt": "Logo do E-Clinic",
+          "en": "E-Clinic logo"
+        }
+      },
+      "demo": false,
+      "status": "desativado",
+      "tecnologias": [
+        "Next.js",
+        "Supabase",
+        "Stripe"
+      ],
+      "problema": {
+        "pt": "As rotinas de uma clínica odontológica ficam espalhadas em processos dispersos.",
+        "en": "A dental clinic’s routines end up scattered across disconnected processes."
+      },
+      "solucao": {
+        "pt": "O E-Clinic foi pensado para reunir em uma única plataforma as rotinas centrais de uma clínica odontológica, conectando agendamento, prontuário, financeiro, permissões e leitura operacional.",
+        "en": "E-Clinic was designed to bring a dental clinic's core routines into one platform, connecting scheduling, patient records, finance, permissions, and operational visibility."
+      },
+      "papel": {
+        "pt": "Desenvolvi o projeto sozinho, com auxílio de IA.",
+        "en": "I developed the project on my own, with AI assistance."
+      },
+      "enderecosAntigos": [
+        "e-clinic",
+        "projetos/e-clinic.html"
+      ],
+      "tecnologiasDetalhe": [
+        "Next.js App Router",
+        "React",
+        "TypeScript",
+        "Tailwind CSS",
+        "shadcn/ui",
+        "Supabase Auth",
+        "Supabase Storage",
+        "PostgreSQL + RLS",
+        "RBAC",
+        "Stripe + Webhooks",
+        "Twilio",
+        "Zod",
+        "PDFKit",
+        "Playwright"
+      ],
+      "entregas": [
+        {
+          "pt": "Organização centralizada da operação clínica e administrativa.",
+          "en": "Centralized clinical and administrative operations."
+        },
+        {
+          "pt": "Estrutura para leitura de indicadores e acompanhamento da rotina.",
+          "en": "A foundation for performance indicators and routine monitoring."
+        },
+        {
+          "pt": "Experiência visual de produto voltada à credibilidade e clareza.",
+          "en": "A polished product experience designed to communicate trust and clarity."
+        },
+        {
+          "pt": "Base pronta para expansão de funcionalidades e integrações.",
+          "en": "A scalable foundation for new features and integrations."
+        }
+      ],
+      "destaques": [
+        {
+          "titulo": {
+            "pt": "Produto completo",
+            "en": "Complete product"
+          },
+          "texto": {
+            "pt": "Conecta regras de negócio, visual de produto e operação real em uma única solução.",
+            "en": "Connects business rules, product design, and real operations in a single solution."
+          }
+        },
+        {
+          "titulo": {
+            "pt": "Identidade forte",
+            "en": "Strong identity"
+          },
+          "texto": {
+            "pt": "Apresentação visual consistente para transmitir confiança e sofisticação tecnológica.",
+            "en": "A consistent visual presentation designed to communicate trust and technological sophistication."
+          }
+        },
+        {
+          "titulo": {
+            "pt": "Base escalável",
+            "en": "Scalable foundation"
+          },
+          "texto": {
+            "pt": "Estrutura pensada para crescer em módulos, integrações e capacidade de uso.",
+            "en": "An architecture designed to grow across modules, integrations, and usage capacity."
+          }
+        }
+      ],
+      "arquitetura": [
+        {
+          "titulo": {
+            "pt": "Camadas bem separadas",
+            "en": "Clear separation of concerns"
+          },
+          "texto": {
+            "pt": "UI em Next.js, Server Actions e handlers no backend, services para regra de negocio e repositories para acesso ao Supabase.",
+            "en": "Next.js UI, Server Actions and backend handlers, services for business logic, and repositories for Supabase access."
+          }
+        },
+        {
+          "titulo": {
+            "pt": "Base orientada a produto",
+            "en": "Product-oriented foundation"
+          },
+          "texto": {
+            "pt": "Autenticacao com Supabase Auth, armazenamento com Supabase Storage e billing com Stripe.",
+            "en": "Supabase Auth for authentication, Supabase Storage for files, and Stripe for billing."
+          }
+        },
+        {
+          "titulo": {
+            "pt": "Seguranca e controle",
+            "en": "Security and control"
+          },
+          "texto": {
+            "pt": "RBAC centralizado, RLS no banco, validacao com Zod e estrutura pensada para multi-clinica com crescimento modular.",
+            "en": "Centralized RBAC, database-level RLS, Zod validation, and a multi-clinic architecture designed for modular growth."
+          }
+        }
+      ],
+      "imagens": [
+        {
+          "arquivo": "assets/eclinic/16-landing.webp",
+          "largura": 1245,
+          "altura": 635,
+          "alt": {
+            "pt": "Landing principal do E-Clinic",
+            "en": "E-Clinic main landing page"
+          },
+          "legenda": {
+            "pt": "Landing principal do produto com hero executivo, proposta de valor e CTA para iniciar o trial.",
+            "en": "Main product landing page with an executive hero, value proposition, and CTA to start a trial."
+          }
+        },
+        {
+          "arquivo": "assets/eclinic/17-landing-1.webp",
+          "largura": 1168,
+          "altura": 558,
+          "alt": {
+            "pt": "Landing de recursos do E-Clinic",
+            "en": "E-Clinic features section"
+          },
+          "legenda": {
+            "pt": "Seção de recursos com foco em operação conectada, prontuário centralizado, segurança e leitura financeira.",
+            "en": "Features section focused on connected operations, centralized records, security, and financial visibility."
+          }
+        },
+        {
+          "arquivo": "assets/eclinic/18-landing-2.webp",
+          "largura": 1147,
+          "altura": 826,
+          "alt": {
+            "pt": "Landing de planos do E-Clinic",
+            "en": "E-Clinic pricing section"
+          },
+          "legenda": {
+            "pt": "Estrutura comercial dos planos com ciclos de assinatura e onboarding guiado para entrada no sistema.",
+            "en": "Pricing structure with subscription cycles and guided onboarding into the system."
+          }
+        },
+        {
+          "arquivo": "assets/eclinic/19-criar-conta.webp",
+          "largura": 644,
+          "altura": 755,
+          "alt": {
+            "pt": "Criação de conta do E-Clinic",
+            "en": "Creating an E-Clinic account"
+          },
+          "legenda": {
+            "pt": "Formulário de criação de conta com dados do responsável, documento, fuso horário e início do período de teste.",
+            "en": "Account creation form with administrator details, identification, time zone, and trial activation."
+          }
+        },
+        {
+          "arquivo": "assets/eclinic/20-criar-conta-1.webp",
+          "largura": 1893,
+          "altura": 669,
+          "alt": {
+            "pt": "Escolha de plano no E-Clinic",
+            "en": "Selecting an E-Clinic subscription plan"
+          },
+          "legenda": {
+            "pt": "Etapa de seleção de plano para assinatura, com opções de período de teste e ciclos mensal, trimestral, semestral e anual.",
+            "en": "Subscription plan selection with trial, monthly, quarterly, semiannual, and annual billing options."
+          }
+        },
+        {
+          "arquivo": "assets/eclinic/21-criar-conta-2.webp",
+          "largura": 1885,
+          "altura": 701,
+          "alt": {
+            "pt": "Resumo da assinatura no E-Clinic",
+            "en": "E-Clinic subscription summary"
+          },
+          "legenda": {
+            "pt": "Painel interno da assinatura com plano atual, histórico de pagamentos e ações rápidas para gerenciamento.",
+            "en": "Internal subscription dashboard with the current plan, payment history, and quick management actions."
+          }
+        },
+        {
+          "arquivo": "assets/eclinic/22-criar-conta-3.png",
+          "largura": 1855,
+          "altura": 817,
+          "alt": {
+            "pt": "Gerenciamento da assinatura no Stripe",
+            "en": "Managing an E-Clinic subscription in Stripe"
+          },
+          "legenda": {
+            "pt": "Gestão da assinatura no Stripe com atualização de plano, cancelamento e controle da forma de pagamento.",
+            "en": "Stripe subscription management for plan changes, cancellation, and payment-method control."
+          }
+        },
+        {
+          "arquivo": "assets/eclinic/23-login-publico.webp",
+          "largura": 1887,
+          "altura": 901,
+          "alt": {
+            "pt": "Tela de login do E-Clinic",
+            "en": "E-Clinic login screen"
+          },
+          "legenda": {
+            "pt": "Tela de login do produto com visual alinhado a landing e acesso direto ao painel da clinica.",
+            "en": "Product login screen aligned with the landing-page identity and providing direct access to the clinic dashboard."
+          }
+        },
+        {
+          "arquivo": "assets/eclinic/00-dashboard.webp",
+          "largura": 1891,
+          "altura": 905,
+          "alt": {
+            "pt": "Dashboard do E-Clinic",
+            "en": "E-Clinic dashboard"
+          },
+          "legenda": {
+            "pt": "Painel principal com visão geral da clínica, agenda do dia, métricas rápidas e alertas inteligentes.",
+            "en": "Main dashboard with a clinic overview, daily schedule, quick metrics, and smart alerts."
+          }
+        },
+        {
+          "arquivo": "assets/eclinic/01-pacientes-cadastro.webp",
+          "largura": 1881,
+          "altura": 879,
+          "alt": {
+            "pt": "Cadastro de pacientes do E-Clinic",
+            "en": "E-Clinic patient registration"
+          },
+          "legenda": {
+            "pt": "Fluxo de cadastro de pacientes com formulário completo e atalho para geração rápida por WhatsApp.",
+            "en": "Patient registration workflow with a complete form and a shortcut for generating a WhatsApp registration link."
+          }
+        },
+        {
+          "arquivo": "assets/eclinic/02-pacientes-lista.webp",
+          "largura": 1617,
+          "altura": 427,
+          "alt": {
+            "pt": "Lista de pacientes do E-Clinic",
+            "en": "E-Clinic patient list"
+          },
+          "legenda": {
+            "pt": "Listagem de pacientes com busca, paginação e ações operacionais diretas sobre cada ficha.",
+            "en": "Patient list with search, pagination, and direct operational actions for each record."
+          }
+        },
+        {
+          "arquivo": "assets/eclinic/03-pacientes-dados.webp",
+          "largura": 1647,
+          "altura": 852,
+          "alt": {
+            "pt": "Ficha do paciente no E-Clinic",
+            "en": "E-Clinic patient profile"
+          },
+          "legenda": {
+            "pt": "Ficha detalhada do paciente com foto, assinatura digital e alertas clínicos.",
+            "en": "Detailed patient profile with a photo, digital signature, and clinical alerts."
+          }
+        },
+        {
+          "arquivo": "assets/eclinic/04-pacientes-prontuario.webp",
+          "largura": 1653,
+          "altura": 655,
+          "alt": {
+            "pt": "Prontuário do paciente no E-Clinic",
+            "en": "E-Clinic patient record"
+          },
+          "legenda": {
+            "pt": "Prontuário com evolução clínica, histórico por data e acompanhamento do atendimento realizado.",
+            "en": "Clinical record with treatment progress, date-based history, and care tracking."
+          }
+        },
+        {
+          "arquivo": "assets/eclinic/05-pacientes-receitas-odontograma.webp",
+          "largura": 1639,
+          "altura": 815,
+          "alt": {
+            "pt": "Receitas e odontograma no E-Clinic",
+            "en": "Prescriptions and odontogram in E-Clinic"
+          },
+          "legenda": {
+            "pt": "Área clínica com receitas, atestados, odontograma e pagamentos organizados no mesmo contexto do paciente.",
+            "en": "Clinical area with prescriptions, medical certificates, odontogram, and payments organized within the patient's context."
+          }
+        },
+        {
+          "arquivo": "assets/eclinic/06-pacientes-documentos.webp",
+          "largura": 1611,
+          "altura": 363,
+          "alt": {
+            "pt": "Documentos e radiografias no E-Clinic",
+            "en": "Documents and X-rays in E-Clinic"
+          },
+          "legenda": {
+            "pt": "Gestão de anexos da ficha com contratos, assinaturas, documentos e radiografias centralizados.",
+            "en": "Centralized management of contracts, signatures, documents, and X-rays attached to the patient record."
+          }
+        },
+        {
+          "arquivo": "assets/eclinic/07-anamnese.webp",
+          "largura": 1885,
+          "altura": 845,
+          "alt": {
+            "pt": "Anamnese no E-Clinic",
+            "en": "Medical history form builder in E-Clinic"
+          },
+          "legenda": {
+            "pt": "Builder de anamnese com status de publicação e ações para copiar link, editar, arquivar e remover.",
+            "en": "Medical history form builder with publishing status and actions to copy the link, edit, archive, or remove a form."
+          }
+        },
+        {
+          "arquivo": "assets/eclinic/08-agenda.webp",
+          "largura": 1879,
+          "altura": 909,
+          "alt": {
+            "pt": "Agenda do E-Clinic",
+            "en": "E-Clinic scheduling module"
+          },
+          "legenda": {
+            "pt": "Agenda diária com calendário, horários do dia e encaixe rápido de agendamentos por faixa de hora.",
+            "en": "Daily schedule with a calendar, time slots, and quick appointment booking by hour."
+          }
+        },
+        {
+          "arquivo": "assets/eclinic/09-orcamentos.webp",
+          "largura": 1877,
+          "altura": 899,
+          "alt": {
+            "pt": "Módulo de orçamentos do E-Clinic",
+            "en": "E-Clinic quote module"
+          },
+          "legenda": {
+            "pt": "Criação de orçamentos com itens, observações, descontos e totalização automática do contrato.",
+            "en": "Quote creation with items, notes, discounts, and automatic contract total calculation."
+          }
+        },
+        {
+          "arquivo": "assets/eclinic/10-contrato-orcamento-pdf.webp",
+          "largura": 584,
+          "altura": 825,
+          "alt": {
+            "pt": "Contrato de tratamento gerado pelo E-Clinic",
+            "en": "Treatment agreement generated by E-Clinic"
+          },
+          "legenda": {
+            "pt": "Contrato de tratamento odontológico gerado a partir do orçamento, pronto para assinatura e envio.",
+            "en": "Dental treatment agreement generated from a quote and ready for signing and delivery."
+          }
+        },
+        {
+          "arquivo": "assets/eclinic/11-relatorios.webp",
+          "largura": 1903,
+          "altura": 849,
+          "alt": {
+            "pt": "Relatórios do E-Clinic",
+            "en": "E-Clinic reports"
+          },
+          "legenda": {
+            "pt": "Relatórios operacionais e financeiros com filtros, exportação e leitura por procedimento e dentista.",
+            "en": "Operational and financial reports with filters, export options, and breakdowns by procedure and dentist."
+          }
+        },
+        {
+          "arquivo": "assets/eclinic/12-procedimentos.webp",
+          "largura": 1875,
+          "altura": 901,
+          "alt": {
+            "pt": "Procedimentos cadastrados no E-Clinic",
+            "en": "Procedures registered in E-Clinic"
+          },
+          "legenda": {
+            "pt": "Cadastro e manutenção da base de procedimentos com valores e ações rápidas de edição.",
+            "en": "Procedure catalog management with pricing and quick-edit actions."
+          }
+        },
+        {
+          "arquivo": "assets/eclinic/13-materiais.webp",
+          "largura": 1895,
+          "altura": 865,
+          "alt": {
+            "pt": "Módulo de materiais do E-Clinic",
+            "en": "E-Clinic materials module"
+          },
+          "legenda": {
+            "pt": "Controle de estoque da clínica com cadastro de materiais, níveis mínimos e visão de alertas.",
+            "en": "Clinic inventory control with material registration, minimum stock levels, and alert visibility."
+          }
+        },
+        {
+          "arquivo": "assets/eclinic/14-financeiro.webp",
+          "largura": 1883,
+          "altura": 879,
+          "alt": {
+            "pt": "Financeiro do E-Clinic",
+            "en": "E-Clinic finance module"
+          },
+          "legenda": {
+            "pt": "Financeiro com exportações, indicadores de caixa, conciliação mensal e consulta por paciente.",
+            "en": "Finance module with exports, cash-flow indicators, monthly reconciliation, and patient-level queries."
+          }
+        },
+        {
+          "arquivo": "assets/eclinic/15-usuarios-censurado.webp",
+          "largura": 1877,
+          "altura": 837,
+          "alt": {
+            "pt": "Gestão de usuários do E-Clinic",
+            "en": "E-Clinic user management"
+          },
+          "legenda": {
+            "pt": "Gestão de equipe com perfis, permissões por módulo e cadastro de novos profissionais.",
+            "en": "Team management with user profiles, module-level permissions, and professional onboarding."
+          }
+        }
+      ]
+    },
+    {
+      "slug": "localfood",
+      "oculto": true,
+      "secoes": [
+        "sistemas"
+      ],
+      "repo": null,
+      "nome": {
+        "pt": "LocalFood",
+        "en": "LocalFood"
+      },
+      "descricao": {
+        "pt": "Plataforma criada para livrar restaurantes de taxas abusivas.",
+        "en": "Platform created to free restaurants from abusive fees."
+      },
+      "privado": true,
+      "status": "desenvolvimento",
+      "tecnologias": [],
+      "problema": {
+        "pt": "Restaurantes pagam taxas abusivas para usar plataformas.",
+        "en": "Restaurants pay abusive fees to use platforms."
+      },
+      "solucao": null,
+      "papel": {
+        "pt": "Desenvolvi o projeto sozinho, com auxílio de IA.",
+        "en": "I developed the project on my own, with AI assistance."
+      }
+    },
+    {
+      "slug": "agente-prospeccao-b2b",
+      "oculto": true,
+      "secoes": [
+        "processos-seletivos"
+      ],
+      "repo": "agente-prospeccao-b2b",
+      "nome": {
+        "pt": "agente-prospeccao-b2b",
+        "en": "agente-prospeccao-b2b"
+      },
+      "descricao": {
+        "pt": "Agente que procura empresas para a venda de serviços de marketing.",
+        "en": "Agent that finds companies to sell marketing services to."
+      },
+      "tecnologias": [
+        "Next.js",
+        "Supabase",
+        "TypeScript"
+      ],
+      "problema": {
+        "pt": "Encontrar, qualificar e organizar empresas com potencial comercial.",
+        "en": "Find, qualify, and organize companies with commercial potential."
+      },
+      "solucao": {
+        "pt": "O fluxo vai da descoberta de empresas à coleta de evidências, à pontuação e à revisão humana. Nenhum primeiro contato é enviado sem aprovação.",
+        "en": "The workflow goes from finding companies to collecting evidence, scoring, and human review. No first contact is sent without approval."
+      },
+      "papel": {
+        "pt": "Desenvolvi o projeto sozinho, com auxílio de IA.",
+        "en": "I developed the project on my own, with AI assistance."
+      },
+      "linguagem": "TypeScript",
+      "tecnologiasDetalhe": [
+        "Next.js",
+        "React",
+        "TypeScript",
+        "Supabase",
+        "Zod",
+        "Brave Search API"
+      ]
+    },
+    {
+      "slug": "sistema-de-checkin",
+      "secoes": [
+        "processos-seletivos"
+      ],
+      "repo": "sistema-de-checkin",
+      "nome": {
+        "pt": "Sistema de check-in (HAOC)",
+        "en": "Check-in system (HAOC)"
+      },
+      "descricao": {
+        "pt": "Check-in hospitalar com totem de chegada e tela da recepção, feito para o desafio júnior do Hospital Alemão Oswaldo Cruz.",
+        "en": "Hospital check-in with an arrival kiosk and a reception screen, built for Hospital Alemão Oswaldo Cruz’s junior challenge."
+      },
+      "logo": {
+        "arquivo": "assets/logos/oswaldo-cruz.webp",
+        "alt": {
+          "pt": "Logo do Hospital Alemão Oswaldo Cruz",
+          "en": "Hospital Alemão Oswaldo Cruz logo"
+        }
+      },
+      "tecnologias": [
+        "NestJS",
+        "React",
+        "TypeScript"
+      ],
+      "problema": {
+        "pt": "Registrar a chegada de pacientes e mostrar à recepção a fila do dia.",
+        "en": "Record patient arrivals and show the reception desk the day’s queue."
+      },
+      "solucao": {
+        "pt": "O paciente informa o CPF no totem, a API consulta o cadastro e a recepção vê a fila em ordem de chegada.",
+        "en": "Patients enter their CPF at the kiosk, the API checks the registry, and reception sees the queue in order of arrival."
+      },
+      "papel": {
+        "pt": "Desenvolvi o projeto sozinho, com auxílio de IA.",
+        "en": "I developed the project on my own, with AI assistance."
+      },
+      "tecnologiasDetalhe": [
+        "NestJS",
+        "React",
+        "TypeScript",
+        "Vite",
+        "Express",
+        "Jest",
+        "Playwright",
+        "Docker",
+        "GitHub Actions"
+      ]
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 (() => {
   const prefersReducedMotion = () => window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-  const isProjectDetailPage = document.body?.classList.contains("project-detail-page");
+  const isProjectDetailPage = Boolean(document.body?.matches(".project-detail-page, .projects-page"));
   const pageIsEnglish = document.documentElement.lang.toLowerCase().startsWith("en");
 
   // Prevent browser from restoring previous scroll position
@@ -10,7 +10,7 @@
 
   const initialHash = window.location.hash;
   const navigationEntry = performance.getEntriesByType?.("navigation")?.[0];
-  const cameFromProjectDetail = /\/(?:projetos\/[^/]+\.html|e-clinic\/?|mosquiteira\.com-sistema\/?|or(?:ç|%c3%a7)amentos\/?|renunciasfiscais\/?|reformaagraria\/?)$/i.test(
+  const cameFromProjectDetail = /\/(?:projetos\/.*|e-clinic\/?|mosquiteira\.com-sistema\/?|or(?:ç|%c3%a7)amentos\/?|renunciasfiscais\/?|reformaagraria\/?)$/i.test(
     new URL(document.referrer || window.location.href).pathname
   );
   const shouldStartAtTop = !initialHash && (navigationEntry?.type === "reload" || !cameFromProjectDetail);
@@ -102,7 +102,7 @@
     nav.innerHTML = `
       <div class="nav-inner">
         <a class="nav-brand" href="${pageIsEnglish ? "/index-en.html#home" : "/index.html#inicio"}" aria-label="${pageIsEnglish ? "www.hictorvugo.com.br — home" : "www.hictorvugo.com.br — início"}">
-          <img class="nav-logo" src="/assets/brand/vhs-logo-mark.png" alt="" aria-hidden="true" width="512" height="512" decoding="async">
+          <img class="nav-logo" src="/assets/brand/victor-avatar.jpg" alt="" aria-hidden="true" width="160" height="160" decoding="async">
           <span>www.hictorvugo.com.br</span>
         </a>
         <div class="nav-separator"></div>
@@ -167,9 +167,6 @@
   function initRevealAnimations() {
     const reduceMotion = prefersReducedMotion();
     const revealSelectors = [
-      ".hero",
-      ".hero-content > *",
-      ".hero-image",
       ".section-title",
       ".about-text",
       ".timeline-content",
@@ -177,7 +174,7 @@
       ".academic-matrix-head",
       ".academic-card",
       ".project-showcase-head",
-      ".skill-category",
+      ".tech-group",
       ".contact-intro",
       ".contact-card",
       ".project-detail-topbar",
@@ -212,7 +209,87 @@
     );
 
     elements.forEach((element) => observer.observe(element));
-    document.querySelector(".hero")?.classList.add("is-visible");
+  }
+
+  // Luz do hero: segue o mouse só no fundo. A malha interna anda ao contrário para parecer fixa.
+  function initHeroLight() {
+    const GRID = 48;
+    const light = document.querySelector(".hero-light");
+    const hero = light?.closest(".hero");
+    if (!hero) return;
+
+    const grid = light.firstElementChild;
+    const allowed = window.matchMedia("(hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference)");
+    const current = { x: 0, y: 0 };
+    const target = { x: 0, y: 0 };
+    let frame = 0;
+    let last = 0;
+
+    const step = (now) => {
+      const ease = 1 - Math.exp(-Math.min(now - last, 50) / 110);
+      last = now;
+      let moving = false;
+      for (const axis of ["x", "y"]) {
+        const gap = target[axis] - current[axis];
+        moving ||= Math.abs(gap) > 0.2;
+        current[axis] = Math.abs(gap) > 0.2 ? current[axis] + gap * ease : target[axis];
+      }
+      light.style.transform = `translate3d(${current.x}px, ${current.y}px, 0)`;
+      grid.style.transform = `translate3d(${-(current.x % GRID)}px, ${-(current.y % GRID)}px, 0)`;
+      light.style.setProperty("--warm", Math.min(1, Math.max(0, current.x / hero.offsetWidth)).toFixed(3));
+      frame = moving ? requestAnimationFrame(step) : 0;
+    };
+
+    hero.addEventListener("pointermove", (event) => {
+      if (!allowed.matches) return;
+      const box = hero.getBoundingClientRect();
+      target.x = event.clientX - box.left;
+      target.y = event.clientY - box.top;
+      if (!light.classList.contains("is-on")) {
+        light.classList.add("is-on");
+        Object.assign(current, target);
+      }
+      if (frame) return;
+      last = performance.now();
+      frame = requestAnimationFrame(step);
+    });
+    hero.addEventListener("pointerleave", () => light.classList.remove("is-on"));
+  }
+
+  // No celular, cada grupo de tecnologias abre ao toque. O primeiro começa aberto.
+  function initTechGroups() {
+    const groups = Array.from(document.querySelectorAll(".tech-group"));
+    if (!groups.length) return;
+
+    const small = window.matchMedia("(max-width: 760px)");
+    const setOpen = (group, open) => {
+      group.classList.toggle("is-collapsed", !open);
+      group.querySelector("h3 button")?.setAttribute("aria-expanded", String(open));
+    };
+    const sync = () => {
+      groups.forEach((group, index) => {
+        const title = group.querySelector("h3");
+        const list = group.querySelector("ul");
+        const name = title.dataset.name || (title.dataset.name = title.textContent);
+
+        if (!small.matches) {
+          title.textContent = name;
+          setOpen(group, true);
+          return;
+        }
+        const button = document.createElement("button");
+        button.type = "button";
+        button.textContent = name;
+        list.id = `tech-list-${index}`;
+        button.setAttribute("aria-controls", list.id);
+        button.addEventListener("click", () => setOpen(group, group.classList.contains("is-collapsed")));
+        title.replaceChildren(button);
+        setOpen(group, index === 0);
+      });
+    };
+
+    small.addEventListener("change", sync);
+    sync();
   }
 
   function initProjectGallery() {
@@ -770,6 +847,8 @@
   initProjectNavbar();
   initSectionNavigation();
   initRevealAnimations();
+  initHeroLight();
+  initTechGroups();
   initProjectGallery();
   initProjectShotCarousel();
   initProjectImageLightbox();

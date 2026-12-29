@@ -1,0 +1,146 @@
+/* Acabamento das páginas de projeto. Última camada de styles.css. */
+body.project-detail-page {
+  background: var(--paper);
+}
+
+body.project-detail-page::before {
+  display: none;
+}
+
+.project-detail-shell {
+  padding-top: calc(var(--nav-h) + 8px);
+}
+
+.project-scroll-box,
+.project-detail-hero.project-scroll-box {
+  border: 1px solid var(--line);
+  border-radius: 0;
+  background: #fff;
+  box-shadow: none;
+  backdrop-filter: none;
+}
+
+.project-detail-hero.project-scroll-box {
+  padding: clamp(32px, 6vw, 80px);
+  border-top: 3px solid var(--copper);
+}
+
+.project-detail-hero::before {
+  display: none;
+}
+
+.project-detail-breadcrumb {
+  font-weight: 500;
+  letter-spacing: 0;
+  text-transform: none;
+}
+
+.project-detail-kicker {
+  padding: 0;
+  background: none;
+  font-weight: 600;
+  letter-spacing: 0;
+  text-transform: none;
+}
+
+.project-detail-title,
+.detail-card-title {
+  font-family: var(--font-title);
+  font-weight: 500;
+}
+
+.project-detail-title {
+  letter-spacing: -0.052em;
+  line-height: 1;
+}
+
+.detail-card-title {
+  font-size: 1.6rem;
+  letter-spacing: -0.04em;
+  line-height: 1.15;
+}
+
+.project-detail-title-image-eclinic,
+.project-detail-title-image-sources,
+.project-shot-card,
+.project-lightbox-dialog,
+.project-lightbox-image,
+.project-lightbox-nav,
+.project-lightbox-close,
+.project-shot-expand,
+.project-shot-nav-button {
+  border-radius: 0;
+  box-shadow: none;
+}
+
+.project-detail-meta span,
+.detail-stack span {
+  border-color: var(--line);
+  background: none;
+  font-weight: 500;
+}
+
+.detail-card {
+  background: #fff;
+  box-shadow: none;
+  backdrop-filter: none;
+}
+
+.project-section-box > .detail-card {
+  padding: 0 clamp(0px, 1.5vw, 20px);
+  border: 0;
+}
+
+.project-section-box-pair > .detail-card + .detail-card {
+  padding-left: clamp(20px, 3vw, 40px);
+  border-left: 1px solid var(--line);
+}
+
+.detail-highlight-item {
+  padding: 16px 0 4px;
+  border: 0;
+  border-top: 1px solid var(--line);
+  background: none;
+}
+
+.project-shot-dot {
+  border-radius: 50%;
+  background: rgba(16, 19, 21, 0.2);
+}
+
+.project-shot-expand,
+.project-lightbox,
+.project-lightbox-dialog {
+  background: rgba(16, 19, 21, 0.9);
+}
+
+.project-lightbox-image {
+  background: var(--graphite);
+}
+
+.project-detail-footer {
+  border-color: var(--line);
+  background: rgba(255, 255, 255, 0.96);
+  box-shadow: none;
+}
+
+@media (hover: hover) {
+  .project-detail-page .detail-card:hover,
+  .project-detail-page .detail-stack span:hover {
+    border-color: var(--line);
+    box-shadow: none;
+    transform: none;
+  }
+
+  .project-detail-page .project-section-box > .detail-card:hover {
+    transform: none;
+  }
+}
+
+@media (max-width: 900px) {
+  .project-section-box-pair > .detail-card + .detail-card {
+    padding: 24px 0 0;
+    border-top: 1px solid var(--line);
+    border-left: 0;
+  }
+}

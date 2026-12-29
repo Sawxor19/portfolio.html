@@ -16,7 +16,8 @@ try {
   await page.setViewport({ width: 1200, height: 630 });
   
   const filePath = path.join(__dirname, 'og.html');
-  await page.goto(pathToFileURL(filePath).href, { waitUntil: 'networkidle0' });
+  for (const [query, output] of [['', 'og-image-v6.png'], ['?lang=en', 'og-image-v6-en.png']]) {
+  await page.goto(pathToFileURL(filePath).href + query, { waitUntil: 'networkidle0' });
   await page.evaluate(async () => {
     await document.fonts.ready;
     await Promise.all(
@@ -30,10 +31,12 @@ try {
   });
   
   await page.screenshot({
-    path: path.join(__dirname, 'og-image-v5.png'),
+    path: path.join(__dirname, output),
     clip: { x: 0, y: 0, width: 1200, height: 630 }
   });
   
+  console.log(`Imagem salva: ${output}`);
+  }
+
   await browser.close();
-  console.log('OG image saved as og-image-v5.png');
 })();
