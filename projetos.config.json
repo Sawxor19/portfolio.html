@@ -625,8 +625,8 @@
             "en": "3 automations"
           },
           "texto": {
-            "pt": "atendimento com IA, orçamento em PDF e pedido de produção",
-            "en": "AI customer service, PDF quotes, and production orders"
+            "pt": "atendimento com a IA da Meta, orçamento em PDF e pedido de produção",
+            "en": "customer service with Meta's AI, PDF quotes, and production orders"
           }
         }
       ],
@@ -637,8 +637,8 @@
             "en": "1. First contact"
           },
           "texto": {
-            "pt": "Um agente de IA já atende os clientes e só chama uma pessoa quando a conversa chega ao agendamento. Antes, era tudo manual.",
-            "en": "An AI agent already serves customers and only brings in a person when the conversation reaches scheduling. It used to be fully manual."
+            "pt": "A IA da Meta já atende os clientes e só chama uma pessoa quando a conversa chega ao agendamento. Antes, era tudo manual.",
+            "en": "Meta's AI already serves customers and only brings in a person when the conversation reaches scheduling. It used to be fully manual."
           }
         },
         {
