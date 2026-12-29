@@ -312,8 +312,8 @@
         "SQLite"
       ],
       "problema": {
-        "pt": "Cada cliente passava por telefone, papel e planilhas até o serviço terminar. Pela minha estimativa, esse caminho somava de 4 a 5 horas por cliente, com os dados espalhados.",
-        "en": "Each customer went through phone calls, paper, and spreadsheets until the job was done. By my estimate, that added up to 4 to 5 hours per customer, with data scattered along the way."
+        "pt": "Pela minha estimativa, cada cliente exigia de 4 a 5 horas de trabalho manual: responder mensagens e áudios, calcular o preço por m², montar o orçamento, passar a ordem de serviço para o papel e gerar o recibo.",
+        "en": "By my estimate, each customer took 4 to 5 hours of manual work: answering text and voice messages, calculating the price per square meter, preparing the quote, copying the work order onto paper, and issuing the receipt."
       },
       "solucao": {
         "pt": "Uma única aplicação acompanha as sete etapas do processo. O que é digitado uma vez segue para a etapa seguinte, os dados ficam centralizados e o armazenamento em nuvem é pequeno.",
@@ -667,8 +667,8 @@
             "en": "4. Quote"
           },
           "texto": {
-            "pt": "O PDF é gerado e enviado ao cliente automaticamente. Antes, era feito à mão.",
-            "en": "The PDF is generated and sent to the customer automatically. It used to be done by hand."
+            "pt": "O PDF é gerado e enviado ao cliente automaticamente. Antes, o cálculo e o orçamento eram feitos à mão.",
+            "en": "The PDF is generated and sent to the customer automatically. The calculation and the quote used to be done by hand."
           }
         },
         {
