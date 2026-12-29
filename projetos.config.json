@@ -611,6 +611,16 @@
       "resultados": [
         {
           "valor": {
+            "pt": "4–5 h → 30 min",
+            "en": "4–5 h → 30 min"
+          },
+          "texto": {
+            "pt": "de trabalho manual por cliente (estimativa)",
+            "en": "of manual work per customer (estimate)"
+          }
+        },
+        {
+          "valor": {
             "pt": "7 etapas",
             "en": "7 steps"
           },
@@ -621,12 +631,12 @@
         },
         {
           "valor": {
-            "pt": "3 automações",
-            "en": "3 automations"
+            "pt": "5 automações",
+            "en": "5 automations"
           },
           "texto": {
-            "pt": "atendimento com a IA da Meta, orçamento em PDF e pedido de produção",
-            "en": "customer service with Meta's AI, PDF quotes, and production orders"
+            "pt": "atendimento com a IA da Meta, cálculo do preço, orçamento, pedido de produção e recibo",
+            "en": "customer service with Meta's AI, pricing, quotes, production orders, and receipts"
           }
         }
       ],
@@ -667,8 +677,8 @@
             "en": "4. Quote"
           },
           "texto": {
-            "pt": "O PDF é gerado e enviado ao cliente automaticamente. Antes, o cálculo e o orçamento eram feitos à mão.",
-            "en": "The PDF is generated and sent to the customer automatically. The calculation and the quote used to be done by hand."
+            "pt": "O sistema calcula o preço, gera o PDF e envia ao cliente automaticamente. Antes, o cálculo e o orçamento eram feitos à mão.",
+            "en": "The system calculates the price, generates the PDF, and sends it to the customer automatically. The calculation and the quote used to be done by hand."
           }
         },
         {
@@ -697,8 +707,8 @@
             "en": "7. Installation and payment"
           },
           "texto": {
-            "pt": "Basta dar baixa no sistema, e tudo fica no banco de dados. Antes, era preciso preencher planilhas.",
-            "en": "The job is simply marked as done, and everything is stored in the database. It used to require filling in spreadsheets."
+            "pt": "Basta dar baixa no sistema: o recibo é gerado e tudo fica no banco de dados. Antes, era preciso preencher planilhas.",
+            "en": "The job is simply marked as done: the receipt is generated and everything is stored in the database. It used to require filling in spreadsheets."
           }
         }
       ]

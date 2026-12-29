@@ -26,7 +26,7 @@ const CV = {
       ["Testes", "Playwright, Jest, Vitest, ESLint"],
     ],
     projects: [
-      ["Sistema Mosquiteira.com", "Em uso", "Sistema de gestão que reúne clientes, orçamentos, agenda, logística, estoque, financeiro e produção. API REST com autenticação, geração de PDFs, mapas e publicação na Oracle Cloud.", "React, Vite, Node.js, Express, SQLite, Google Maps, PDFKit"],
+      ["Sistema Mosquiteira.com", "Em uso", "Sistema de gestão que leva cada cliente do primeiro contato ao pagamento. Reduziu o trabalho manual de 4 a 5 horas para cerca de 30 minutos por cliente (estimativa), com cálculo de preço, orçamento, pedido de produção e recibo automáticos, além do primeiro atendimento com a IA da Meta. API REST com autenticação, geração de PDFs, mapas e publicação na Oracle Cloud.", "React, Vite, Node.js, Express, SQLite, Google Maps, PDFKit"],
       ["E-Clinic", "Projeto próprio, desativado", "Plataforma SaaS para clínicas odontológicas, com agenda, prontuário, financeiro, controle de acesso por perfil e assinaturas.", "Next.js, TypeScript, Supabase, PostgreSQL, Stripe, Twilio"],
       ["Renúncias Fiscais de Santos", "Análise de dados", "Tratamento e análise de dados públicos, com painel sobre a distribuição das renúncias fiscais.", "Python, Pandas, Jupyter, Chart.js"],
     ],
@@ -51,11 +51,11 @@ const CV = {
       ["Data", "PostgreSQL, SQLite, Supabase, Pandas, NumPy, Matplotlib, scikit-learn, Jupyter, Excel"],
       ["Artificial intelligence", "Claude, ChatGPT/Codex, DeepSeek, and Kimi"],
       ["Security", "JWT, RBAC, Row Level Security, HMAC, scrypt, Helmet, CORS, rate limiting"],
-      ["Infrastructure and CI/CD", "Linux, Oracle Cloud, Docker, Nginx, GitHub Actions, Vercel, logging and metrics"],
+      ["Infrastructure and CI/CD", "Linux, Oracle Cloud, Docker, Nginx, GitHub Actions, Vercel, logs, metrics"],
       ["Testing", "Playwright, Jest, Vitest, ESLint"],
     ],
     projects: [
-      ["Mosquiteira.com Management System", "In use", "Management system covering customers, quotes, scheduling, logistics, inventory, finance, and production. REST API with authentication, PDF generation, maps, and deployment on Oracle Cloud.", "React, Vite, Node.js, Express, SQLite, Google Maps, PDFKit"],
+      ["Mosquiteira.com Management System", "In use", "Takes each customer from first contact to payment. Cut manual work from 4–5 hours to about 30 minutes per customer (estimate), with automatic pricing, quotes, production orders, and receipts, plus Meta's AI for first contact. Authenticated REST API on Oracle Cloud.", "React, Vite, Node.js, Express, SQLite, Google Maps, PDFKit"],
       ["E-Clinic", "Personal project, discontinued", "SaaS platform for dental clinics, with scheduling, patient records, finance, role-based access, and subscriptions.", "Next.js, TypeScript, Supabase, PostgreSQL, Stripe, Twilio"],
       ["Tax Incentives in Santos", "Data analysis", "Processing and analysis of public data, with a dashboard on how tax incentives are distributed.", "Python, Pandas, Jupyter, Chart.js"],
     ],
@@ -76,14 +76,14 @@ const html = (c) => {
   return `<!DOCTYPE html><html lang="${c.lang}"><head><meta charset="UTF-8"><title>${c.doc}</title>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Inter+Tight:wght@500&display=swap" rel="stylesheet">
 <style>
-@page { size: A4; margin: 11mm 14mm; }
+@page { size: A4; margin: 9mm 14mm; }
 * { box-sizing: border-box; margin: 0; padding: 0; }
 body { color: #101315; font: 400 8.8pt/1.4 "Inter", Arial, sans-serif; }
 a { color: inherit; text-decoration: none; }
 h1 { font: 500 25pt/1 "Inter Tight", "Inter", sans-serif; letter-spacing: -0.015em; }
 .title { margin-top: 5pt; color: #a94f27; font-size: 11.5pt; font-weight: 500; }
 .contact { margin-top: 5pt; color: #5f6163; font-size: 8.6pt; }
-section { display: grid; grid-template-columns: 25mm 1fr; gap: 5mm; margin-top: 8pt; padding-top: 7pt; border-top: 0.6pt solid #cfcdc8; }
+section { display: grid; grid-template-columns: 25mm 1fr; gap: 5mm; margin-top: 7.5pt; padding-top: 6.5pt; border-top: 0.6pt solid #cfcdc8; }
 h2 { font-size: 8.8pt; font-weight: 600; }
 h3 { font-size: 9.2pt; font-weight: 600; }
 .item { break-inside: avoid; } .item + .item { margin-top: 5.5pt; }
